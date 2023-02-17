@@ -5,7 +5,6 @@ Xyna Zeta is a User Interface (UI) component library that developers can use in 
 Xyna Zeta is part of the [Xyna Modeller](https://github.com/GIP-SmartMercial/xyna-modeller) repository and integrated into it as a submodule.
 
 ### Code Explanation
-### Code Explanation
 | Folder | Explanation |
 | ------------- | ------------- |
 | a11y| | 
