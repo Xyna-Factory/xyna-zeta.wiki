@@ -40,6 +40,7 @@ To reference this single instance for one of your menues inside the website, cre
     xc-i18n
 >open-menu</xc-button>
 ```
+*Hint: If you don't need a flag to switch visibility, just set `"true; let menuService"`*
 
 ### Example TS
 ```
