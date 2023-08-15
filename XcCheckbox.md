@@ -1,5 +1,5 @@
 ## Name
-XcButton
+XcCheckbox
 
 ## Description
 Wraps a basic HTML checkbox.
