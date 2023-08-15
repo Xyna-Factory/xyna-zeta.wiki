@@ -7,7 +7,7 @@ Wraps a basic HTML input with some extra features like
 * Value-change observable
 * Validation
 ## Hints
-There is both a disabled and a readonly attribute. With both, the text won’t be editable while with the latter one set, the input can still get the keyboard focus.
+There is both a `disabled` and a `readonly` attribute. With both, the text won’t be editable while with the latter one set, the input can still get the keyboard focus.
 
 ## Example Implementation
 ```html
