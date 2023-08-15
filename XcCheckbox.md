@@ -5,7 +5,7 @@ XcButton
 Wraps a basic HTML checkbox.
 
 ## Hints
-If not explicitly set (via data-bound `checked` value or via click), the initial value is _indeterminate_, which value is `null` in contrast to an unchecked checkbox which value is `false`.
+If not explicitly set (via data-bound `checked` value or via click), the initial value is _indeterminate_, whose value is `null` in contrast to an unchecked checkbox, whose value is `false`.
 
 ## Example Implementation
 ```html
