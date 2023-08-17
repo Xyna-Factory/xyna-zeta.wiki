@@ -13,9 +13,11 @@ A table, that can be filled by server call or locally. It can be configured to b
 * `xc-table-multiselect`: allows the user to select multiple rows.
 
 ## Example Implementation
-```html
 
+```html
+```
 ```js
+```
 
 ### Result
 
