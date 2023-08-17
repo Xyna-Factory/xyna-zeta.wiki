@@ -22,6 +22,7 @@ dataSource: XcRemoteTableDataSource<XoOrderOverviewEntry>;
 constructor(
 ...
 ) {
+  ...
   this.dataSource = new XcRemoteTableDataSource(apiService, i18nService, RTC, 'xmcp.processmonitor.GetOrderOverview');
   this.dataSource.output = XoOrderOverviewEntryArray;
 }
