@@ -5,7 +5,7 @@ XcTable
 A table, that can be filled by server call or locally. It can be configured to be selectable by user. The selection can be acquired through selectionmodel.
 
 ## Attributes
-* `xc-table-datasource`: 
+* `xc-table-datasource`: Central attribute to bind the actual content of rows.
 * `xc-table-allowsort`: enable sorting in header
 * `xc-table-allowfilter`: enable filter field in header
 * `xc-table-allowactivate`: allows the user to "activate" rows by double click
@@ -13,12 +13,17 @@ A table, that can be filled by server call or locally. It can be configured to b
 * `xc-table-multiselect`: allows the user to select multiple rows.
 
 ## Example Implementation
-
 ```html
+<xc-table [xc-table-datasource]="datasource" xc-table-allowsort xc-table-allowselect></xc-table>
 ```
 
 ```js
+dataSource: XcRemoteTableDataSource<XoOrderOverviewEntry>;
+constructor(
+...
+) {
+  this.dataSource = new XcRemoteTableDataSource(apiService, i18nService, RTC, 'xmcp.processmonitor.GetOrderOverview');
+  this.dataSource.output = XoOrderOverviewEntryArray;
+}
 ```
-
-### Result
 
