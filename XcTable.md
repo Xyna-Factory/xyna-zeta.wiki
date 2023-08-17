@@ -18,13 +18,15 @@ A table, that can be filled by server call or locally. It can be configured to b
 ```
 
 ```js
-dataSource: XcRemoteTableDataSource<XoOrderOverviewEntry>;
+dataSource: XcRemoteTableDataSource<XoSomeDatatype>;
 constructor(
 ...
 ) {
   ...
-  this.dataSource = new XcRemoteTableDataSource(apiService, i18nService, RTC, 'xmcp.processmonitor.GetOrderOverview');
-  this.dataSource.output = XoOrderOverviewEntryArray;
+  this.dataSource = new XcRemoteTableDataSource(apiService, i18nService, RTC, 'xmcp.path.of.some.Workflow');
+  this.dataSource.output = XoSomeDatatypeArray;
+  const input = new XoWorkflowInput();
+  this.dataSource.input = input;
 }
 ```
 
