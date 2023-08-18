@@ -19,10 +19,10 @@ Allows to combine predefined standard components in workflow and show them at a 
 > * `style`: Whitespace seperated list of CSS classes
 * `FormDefinition` Container, that can include other definition components.
 * `FormPanelDefinition` Deviate from FormDefinition, but generate XcPanel
-> `header`: Displays elements in header. Position can be defined by `Left Area` and `Right Area`.
-> `footer`: Same as Header for footer
+> * `header`: Displays elements in header. Position can be defined by `Left Area` and `Right Area`.
+> * `footer`: Same as Header for footer
 * `TablePanelDefinition` Generate a table in a panel. It can be defined a tableinfo Workflow and a Workflow, that will be called if the user select a row.
-> `selectionDataPath` If user select a row and workflow for selection is defined, this attribute defines input for selection Workflow.
+> * `selectionDataPath` If user select a row and workflow for selection is defined, this attribute defines input for selection Workflow.
 * `TreePanelDefinition`
 * `TextItemDefinition`
 * `TextInputDefinition`
