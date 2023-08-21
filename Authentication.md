@@ -5,5 +5,5 @@ Zeta implements both of these options but is ready to learn more authentication 
 ## Login as a Xyna user
 Set `environment.zeta.auth.credentialsLogin` to `true`.
 
-## Login against an LDAP
+## Login towards an LDAP
 Set `environment.zeta.auth.smartCardLogin` to `true`.
