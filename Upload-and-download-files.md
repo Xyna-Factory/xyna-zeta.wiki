@@ -12,7 +12,7 @@ ApiService::download
 
 ## Browse
 ```
-ApiService.browse
+ApiService::browse
 ```
 
 ## See also
