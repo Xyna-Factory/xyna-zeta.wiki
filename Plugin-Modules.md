@@ -19,6 +19,7 @@ Add an environment path for each Xyna Factory module to tsconfig.json’s `paths
   "@fman/*": ["projects/xyna/src/app/xfm/factory-manager/*"],
   …
 }
+```
 
 ## Import respective modules
 Import the desired modules inside your module where you want to use the Xyna component.
