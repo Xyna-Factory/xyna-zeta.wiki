@@ -15,5 +15,5 @@ ApiService::download
 ApiService.browse
 ```
 
-## Also see
+## See also
 [Xyna file download](https://github.com/Xyna-Factory/xyna/wiki/File-Download)
