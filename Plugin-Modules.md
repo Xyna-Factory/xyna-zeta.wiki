@@ -36,4 +36,6 @@ Inside `app/_const.scss`, import the respective "_const.scss" file from the xyna
 ## Use a component
 Now, each component of the imported Xyna Factory module can be used.
 For example, add a route to a routing.ts:
-`{ path: 'xyna-properties', component: XynaPropertiesComponent, canActivate: [AuthGuard] }`
+```
+{ path: 'xyna-properties', component: XynaPropertiesComponent, canActivate: [AuthGuard] }
+```
