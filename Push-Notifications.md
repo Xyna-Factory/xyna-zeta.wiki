@@ -11,7 +11,7 @@ The **GuiHttp** application provides a Service `xmcp.yggdrasil.MessageBusUtils.P
 `Correlation: String` - String to correlate events with a subscription, e. g. "OrderProgressUpdate_<OrderId>" (_Attention: also supports wild cards_)  
 `Event: xmcp.yggdrasil.Event` - Payload to transfer along with the message  
 `Persistent: bool` - _true_ means that the event will also be sent to a user logging in after the event occurred.  
-`Product: String` - Origin of the message, e. g. the name of your project. _Attention: Must not be "Xyna" which is used for internal communication only.
+`Product: String` - Origin of the message, e. g. the name of your project. _Attention: Must not be "Xyna" which is used for internal communication only._
 
 ## Poll messages from Xyna
 
