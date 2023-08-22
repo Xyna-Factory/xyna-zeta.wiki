@@ -2,7 +2,7 @@
 XcPanel
 
 ## Description
-A XcPanel is a container, that can contain different other components. It help to structure different data, that belong together. It split into header, section and footer and can be used in a recursive way.
+An XcPanel is a container, that can contain different other components. It help to structure different data, that belong together. It split into header, section and footer and can be used in a recursive way.
 
 ## Structure
 * `<header ...>`: Describes the top of the Panel. It usally contains a titel or some buttons, like refreshing. The subelements can be positioned with the css classes items-left, items-center and items-right
