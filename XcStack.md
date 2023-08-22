@@ -2,9 +2,10 @@
 XcStack
 
 ## Description
-XcStack allows to display elements in a horizontal sliding panels.
+XcStack allows to display elements in horizontally sliding panels.
+
 ## Attributes
-* `xc-stack-items`: Attribute to pass compontents.
+* `xc-stack-items`: Objects containing the sliding panel components and some meta data
 * `xc-stack-active`: activate and deactivate stack. Activation status can be aquired by activeChange observable.
 
 
