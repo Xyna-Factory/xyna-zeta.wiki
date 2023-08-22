@@ -32,6 +32,8 @@ To receive events via this endpoint, you have to specify which types of events y
 ## Unsubscribe from specific event types
 If you don't need to know about specific event types, unsubscribe from them.
 
+**Hint:** If you don't poll an event anymore but did not unsubscribe from it, the events are still gathered for you, ready to be fetched. This might cause memory issues for events with much data.
+
 ### Request
 `POST [...]/unsubscribeProjectEvents/[UUID]`  
 `Payload: Message` - see _subscribeProjectEvents_
