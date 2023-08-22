@@ -21,7 +21,7 @@ The **GuiHttp** application provides a Service `xmcp.yggdrasil.MessageBusUtils.P
 ### Response
 `xmcp.yggdrasil.GetEventsResponse` - same as `events` endpoint. The `updates[]` field is always filled with sub classes of the abstract `xmcp.yggdrasil.ProjectEvent`
 
-To receive events via this endpoint, you first have to specify which types of events you're interested in. This is done with a subscription endpoint.
+To receive events via this endpoint, you have to specify which types of events you're interested in. This is done with a subscription endpoint.
 
 ## Subscribe to specific event types
 
