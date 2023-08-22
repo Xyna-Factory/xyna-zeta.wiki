@@ -13,7 +13,7 @@ A XcPanel is a container, that can contain different other components. It help t
 ```html
  <xc-panel>
      <header>
-         <!-- Not necessary h2. Choose whatever headline tag fits best in your context -->
+         <!-- Not necessarily h2. Choose whatever headline tag fits best in your context -->
          <h2 class="items-left">
              Title
          </h2>
