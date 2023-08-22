@@ -2,7 +2,7 @@
 XcTable
 
 ## Description
-A table, that can be filled by server call or locally. It can be configured to be selectable by user. The selection can be acquired through selectionmodel.
+A table that can be filled by a Workflow or locally. It can be configured to be selectable by user. The selection can be acquired through a selectionmodel.
 
 ## Attributes
 * `xc-table-datasource`: Central attribute to bind the actual content of rows.
