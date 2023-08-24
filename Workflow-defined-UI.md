@@ -23,15 +23,13 @@ Allows to combine predefined standard components in workflow and show them at a 
 > * `footer`: Same as Header for footer
 * `TablePanelDefinition` Generate a table in a panel. It can be defined a tableinfo Workflow and a Workflow, that will be called if the user select a row.
 > * `selectionDataPath` If user select a row and workflow for selection is defined, this attribute defines input for selection Workflow.
-* `TreePanelDefinition`
-* `TextItemDefinition`
-* `TextInputDefinition`
-* `DropdownDefinition`
-* `PossibleValuesDefinition`
-* `ButtonDefinition`
-* `StartOrderButtonDefinition`
-* `ComponentDefinition`
-* `DefinitionListDefinition`
+* `TreePanelDefinition` It shows a panel, that contains a tree of given datatype in datapath.
+* `TextItemDefinition` Shows the value given by the datapath.
+* `TextInputDefinition` Editable  TextItemDefinition.
+* `DropdownDefinition` Creates Dropdown with a label. Pairs of Keys and values will be defined by PossibleValuesDefinition.
+* `PossibleValuesDefinition` Defines a list for a DropdownDefinition.
+* `StartOrderButtonDefinition` Defines a button, which will call a defined Workflow
+* `ComponentDefinition` Reference to a component, which can be defined expizit in typescript.
 
 ## Example Implementation
 ```html
