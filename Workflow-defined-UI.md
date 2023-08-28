@@ -38,3 +38,4 @@ Allows to combine predefined standard components in workflow and show them at a 
     [xc-base-definition-data]="data"
 ></xc-definition-proxy>
 ```
+![WorkflowDefinedUI](https://github.com/Xyna-Factory/xyna-zeta/assets/127193495/0d85cb14-fb17-44a2-ae96-534c6df0d602)
