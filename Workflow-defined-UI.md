@@ -39,5 +39,22 @@ Allows to combine predefined standard components in workflow and show them at a 
 ></xc-definition-proxy>
 ```
 
+```js
+definition: XoBaseDefinition;
+data: XoText;
+
+constructor(private readonly apiService: ApiService) {
+  this.apiService.startOrder(
+      this.rtc,
+      'xmcp.wiki.DefineGUIPanel'
+  ).subscribe(result => {
+      if (result && !result.errorMessage && result.output && result.output.length > 0) {
+        this.definition = result.output[0];
+        this.data = result.output[1];        
+      }
+  });
+}
+```
+
 ### Workflow
 <img alt="workflowDefinedUI" src="https://github.com/Xyna-Factory/xyna-zeta/assets/127193495/0d85cb14-fb17-44a2-ae96-534c6df0d602">
