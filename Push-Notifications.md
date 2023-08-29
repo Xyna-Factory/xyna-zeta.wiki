@@ -26,7 +26,7 @@ To receive events via this endpoint, you have to specify which types of events y
 ## Subscribe to specific event types
 
 ### Request
-`POST [...]/subscribeProjectEvents/[UUID]`. 
+`POST [...]/subscribeProjectEvents/[UUID]`  
 `Payload: Message` - defines the subscription by specifying `context`, `correlation` and `product`
 
 ## Unsubscribe from specific event types
