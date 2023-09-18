@@ -11,3 +11,7 @@ If you want to collaborate and to enhance Zeta, it's easiest to follow these ins
 * We love clean code (follow the lint rules - run `npm run lint` to check)
 * Be careful with information that belongs to your project - keep it from the Zeta sources
 * you can make as many commits and pushes as you want before making the pull request
+
+## See also
+* [Working with Branches](https://docs.github.com/de/pull-requests/collaborating-with-pull-requests/proposing-changes-to-your-work-with-pull-requests/creating-and-deleting-branches-within-your-repository)
+* [Creating a Pull Request](https://docs.github.com/de/pull-requests/collaborating-with-pull-requests/proposing-changes-to-your-work-with-pull-requests/creating-a-pull-request)
