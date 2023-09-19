@@ -3,7 +3,7 @@ Define and orchestrate your website inside a Workflow. The `ZetaFramework` appli
 This way you can design an interactive website (nearly) without writing frontend code.
 
 # Definitions
-_For fields and their documentation look into the Xyna data types themselves.
+_For fields and their documentation look into the Xyna data types themselves._
 
 ## BaseDefinition
 Base definition for all other definitions.
