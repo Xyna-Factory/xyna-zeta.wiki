@@ -1,6 +1,15 @@
 # Description
-Define and orchestrate your website inside a Workflow. The `ZetaFramework` application contains a lot of *definition* data types which represent UI components. Use these to structure and to build up your UI. Transfering them to a Zeta website, they will be transformed into HTML components.
+Define and orchestrate your website inside a Workflow. The `ZetaFramework` application contains a lot of *definition* data types (`xmcp.forms.datatypes`) which represent UI components. Use these to structure and to build up your UI. Transfering them to a Zeta website, they will be transformed into HTML components.
 This way you can design an interactive website (nearly) without writing frontend code.
+
+# Definitions
+_For fields and their documentation look into the Xyna data types themselves.
+
+## BaseDefinition
+Base definition for all other definitions.
+
+
+
 
 ## Name
 XcDefinitionProxy
