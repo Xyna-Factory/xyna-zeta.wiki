@@ -1,3 +1,7 @@
+# Description
+Define and orchestrate your website inside a Workflow. The `ZetaFramework` application contains a lot of *definition* data types which represent UI components. Use these to structure and to build up your UI. Transfering them to a Zeta website, they will be transformed into HTML components.
+This way you can design an interactive website (nearly) without writing frontend code.
+
 ## Name
 XcDefinitionProxy
 
@@ -48,7 +52,7 @@ constructor(private readonly apiService: ApiService) {
       this.rtc,
       'xmcp.wiki.DefineGUIPanel'
   ).subscribe(result => {
-      if (result && !result.errorMessage && result.output && result.output.length > 0) {
+      if (result && !result.errorMessage && result.output && result.output.length > 1) {
         this.definition = result.output[0];
         this.data = result.output[1];        
       }
