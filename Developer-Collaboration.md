@@ -1,9 +1,10 @@
 Zeta wants to grow up - but it needs your help to get mature and strong!
 If you want to collaborate and to enhance Zeta, it's easiest to follow these instructions:
 
-* Don't solely clone the xyna-zeta repository to develop your feature but clone one of the projects using xyna-zeta as a submodule, like the [Xyna-Modeller](https://github.com/Xyna-Factory/xyna-modeller) or the [Zeta-Boilerplate](https://github.com/Xyna-Factory/zeta-boilerplate)
+* [Contribute through forking](https://github.com/Xyna-Factory/xyna/wiki/Contribution)
+* Don't solely clone the xyna-zeta repository to develop your feature but clone one of the projects using xyna-zeta as a submodule, like the [Xyna-Modeller](https://github.com/Xyna-Factory/xyna-modeller) or the [Zeta-Boilerplate](https://github.com/Xyna-Factory/zeta-boilerplate) to be able to test your change properly
 * create an issue inside the [issues section](https://github.com/Xyna-Factory/xyna-zeta/issues) or choose an existing one (there are some with a "good first issue" label)
-* create a feature branch for your feature, check it out (GitHub makes this easy for you) and start coding
+* create a feature branch for your feature (inside your fork), check it out (GitHub makes this easy as the CLI commands will be generated for you) and start coding
 * as soon as you're done, commit your work and make a pull request
 * we will review your code, make comments or approve and merge it
 
