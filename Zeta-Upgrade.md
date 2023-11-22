@@ -1,4 +1,4 @@
 # Instructions on how to perform a Zeta upgrade for your project
 1. update your `package.json` analogously to `zeta/package.json`
-2. if there is an Angular update, too, perform the steps from [here](https://update.angular.io/?l=2&v=14.0-16.0)
-3. look into the Zeta release notes and perform necessary adjustments due to breaking changes
+1. if there is an Angular update, too, perform the steps from [here](https://update.angular.io/?l=2&v=14.0-16.0)
+1. look into the Zeta release notes and perform necessary adjustments due to breaking changes
