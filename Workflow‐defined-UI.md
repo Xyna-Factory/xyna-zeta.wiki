@@ -43,6 +43,7 @@ Allows to combine predefined standard components in workflow and show them at a 
 * `PossibleValuesDefinition` Defines a list for a DropdownDefinition.
 * `StartOrderButtonDefinition` Defines a button, which will call a defined Workflow
 * `ComponentDefinition` Reference to a component, which can be defined expizit in typescript.
+* `DefinitionListDefinition` with `DefinitionListEntryDefinition` Defines a definition list. Since a `<dl>` element is only allowed to have the children `<dt>` and `<dd>`, the `DefinitionListEntryDefinition` element will be unwrapped inside the html and thus aren't able to pass any style information (like the class `pre`). You can set the *Style* for the whole definition list, though. The `DefinitionListEntryDefinition` in turn can contain any other item definition like a `TextInputDefinition`.
 
 ## Example Implementation
 ```html
