@@ -1,31 +1,31 @@
 Material and provide additional functionality for easy communication with a Xyna Factory. Furthermore, they help building GUIs with consistent but highly customizable look-and-feel – for instance via styling. While it is recommended to use Zeta components where possible, they can also be combined with plain Angular, components from other frameworks or plain html elements like divs.
 
 ### Details about the Zeta components
-* [Trees] (https://github.com/Xyna-Factory/xyna-zeta/wiki/XcTree)
+* [Trees](https://github.com/Xyna-Factory/xyna-zeta/wiki/XcTree)
 * [Buttons](https://github.com/Xyna-Factory/xyna-zeta/wiki/XcButton)
 * Icons
 * Dialog Boxes
 * Form Fields
   * Forms
-  * [Input fields] (https://github.com/Xyna-Factory/xyna-zeta/wiki/XcFormInput)
+  * [Input fields](https://github.com/Xyna-Factory/xyna-zeta/wiki/XcFormInput)
   * Validators
   * Text Areas
   * Labels
-  * [Autocomplete & Drop Down Menus] (https://github.com/Xyna-Factory/xyna-zeta/wiki/XcFormAutocomplete-(and-Dropdown))
-  * [Checkboxes] (https://github.com/Xyna-Factory/xyna-zeta/wiki/XcCheckbox)
-* [Menus] (https://github.com/Xyna-Factory/xyna-zeta/wiki/XcMenu)
+  * [Autocomplete & Drop Down Menus](https://github.com/Xyna-Factory/xyna-zeta/wiki/XcFormAutocomplete-(and-Dropdown))
+  * [Checkboxes](https://github.com/Xyna-Factory/xyna-zeta/wiki/XcCheckbox)
+* [Menus](https://github.com/Xyna-Factory/xyna-zeta/wiki/XcMenu)
 * Lists
 * Tab Bars
-* [Tables] (https://github.com/Xyna-Factory/xyna-zeta/wiki/XcTable)
+* [Tables](https://github.com/Xyna-Factory/xyna-zeta/wiki/XcTable)
 * Tooltips
 * Login & Session Handling
 * Detail Areas
-* [Panels] (https://github.com/Xyna-Factory/xyna-zeta/wiki/XcPanel)
+* [Panels](https://github.com/Xyna-Factory/xyna-zeta/wiki/XcPanel)
 * Templates
 * Path Browser
 * Canva
 * Plot
-* [Stack] (https://github.com/Xyna-Factory/xyna-zeta/wiki/XcStack)
+* [Stack](https://github.com/Xyna-Factory/xyna-zeta/wiki/XcStack)
 
 ### Workflow-Defined UI
 TODO
