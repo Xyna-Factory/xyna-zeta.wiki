@@ -6,13 +6,13 @@ Details about the Zeta components:
 * Icons
 * Dialog Boxes
 * Form Fields
-** Forms
-** Input fields
-** Validators
-** Text Areas
-** Labels
-** Drop Down Menus
-** Checkboxes
+* * Forms
+* * Input fields
+* * Validators
+* * Text Areas
+* * Labels
+* * Drop Down Menus
+* * Checkboxes
 * Menus
 * Lists
 * Tab Bars
