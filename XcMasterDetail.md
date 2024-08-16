@@ -11,9 +11,8 @@ This component is meant for simple use cases. A more versatile alternative is th
 
 ## Attributes
 * `xc-master-detail-mode`: Allowed values: _side_, _over_.
-  * _side_: the master area shrinks when the details are shown
+  * _side_: default value, the master area shrinks when the details are shown
   * _over_: the details overlap with the master area and the master area is locked while the details are shown
-  * default: _side_
 * `xc-master-detail-opened`: Boolean-Flag, entscheidet, ob der Detail-Bereich angezeigt wird (default: false).
 xc-master-detail-position: Werte start oder end konfigurieren, auf welcher Seite des Master-Bereichs der Detail-Bereich angezeigt wird (default: end).
 xc-master-detail-side-area-size: Werte full, large, half, golden, small. Breite des Detail-Bereichs von groß nach klein (default: golden).
