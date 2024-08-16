@@ -10,7 +10,7 @@ This component is meant for simple use cases. A more versatile alternative is th
 # !!! TODO !!!
 
 ## Attributes
-* `xc-master-detail-mode`: Allowed values: _side_ (default), _over_.
+* `xc-master-detail-mode`: Allowed values: _side_ (default), _over_
   * _side_: the master area shrinks when the details are shown
   * _over_: the details overlap with the master area and the master area is locked while the details are shown
 * `xc-master-detail-opened`: Boolean-Flag, entscheidet, ob der Detail-Bereich angezeigt wird (default: false).
