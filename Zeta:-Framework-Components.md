@@ -19,7 +19,7 @@ Material and provide additional functionality for easy communication with a Xyna
 * [Tables](https://github.com/Xyna-Factory/xyna-zeta/wiki/XcTable)
 * Tooltips
 * Login & Session Handling
-* Detail Areas
+* [Detail Areas](https://github.com/Xyna-Factory/xyna-zeta/wiki/XcMasterDetail)
 * [Panels](https://github.com/Xyna-Factory/xyna-zeta/wiki/XcPanel)
 * Templates
 * Path Browser
