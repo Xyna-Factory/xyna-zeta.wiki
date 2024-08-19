@@ -9,6 +9,9 @@ Wraps a basic HTML input with some extra features like
 ## Hints
 There is both a `disabled` and a `readonly` attribute. With both, the text wonâ€™t be editable while with the latter one set, the input can still get the keyboard focus.
 
+### Result
+<img width="283" alt="forminput" src="https://github.com/Xyna-Factory/xyna-zeta/assets/107180330/13923747-ac37-40d5-be83-18c8ac665feb">
+
 ## Example Implementation
 ```html
 <xc-form-input
@@ -18,5 +21,3 @@ There is both a `disabled` and a `readonly` attribute. With both, the text wonâ€
     xc-form-validator-required
 ></xc-form-input>
 ```
-### Result
-<img width="283" alt="forminput" src="https://github.com/Xyna-Factory/xyna-zeta/assets/107180330/13923747-ac37-40d5-be83-18c8ac665feb">
