@@ -11,7 +11,7 @@ This component is meant for simple use cases. A more versatile alternative is th
 
 ## Attributes
 * `xc-master-detail-mode`
-  * determines the master area's behaviour when the details are opened
+  * determines the master area's behavior when the details are opened
   * allowed values: _side_ (default), _over_
   * _side_: the master area shrinks when the details are shown
   * _over_: the details overlap with the master area and the master area is locked while the details are shown
