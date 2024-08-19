@@ -16,14 +16,14 @@ Xyna Zeta is part of the [Xyna Modeller](https://github.com/GIP-SmartMercial/xyn
 | xc| | 
 
 ### Further Information
-* [Getting Started](https://github.com/Xyna-Factory/xyna-zeta/wiki/Zeta:-Getting-Started)
-* [Prerequisites](https://github.com/Xyna-Factory/xyna-zeta/wiki/Zeta:-Prerequisites)
-* [Setting Up a Zeta Project](https://github.com/Xyna-Factory/xyna-zeta/wiki/Zeta:-Setting-Up-a-Project)
+* [Getting Started](https://github.com/Xyna-Factory/xyna-zeta/wiki/Getting-Started)
+* [Prerequisites](https://github.com/Xyna-Factory/xyna-zeta/wiki/Prerequisites)
+* [Setting Up a Zeta Project](https://github.com/Xyna-Factory/xyna-zeta/wiki/Setting-Up-a-Project)
 * [Framework Components](https://github.com/Xyna-Factory/xyna-zeta/wiki/Framework-Components)
-* [Developement](https://github.com/Xyna-Factory/xyna-zeta/wiki/Zeta:-Developement)
-* [Xyna Properties](https://github.com/Xyna-Factory/xyna-zeta/wiki/Zeta:-Configuration-via-Xyna-Properties)
-* [Misc](https://github.com/Xyna-Factory/xyna-zeta/wiki/Zeta:-Misc)
-* [Areas of Application](https://github.com/Xyna-Factory/xyna-zeta/wiki/Zeta:-Areas-of-Application)
-* [Exception Codes](https://github.com/Xyna-Factory/xyna-zeta/wiki/Zeta:-Exception-Codes)
-* [Troubleshooting](https://github.com/Xyna-Factory/xyna-zeta/wiki/Zeta:-Troubleshooting)
+* [Developement](https://github.com/Xyna-Factory/xyna-zeta/wiki/Developement)
+* [Xyna Properties](https://github.com/Xyna-Factory/xyna-zeta/wiki/Configuration-via-Xyna-Properties)
+* [Misc](https://github.com/Xyna-Factory/xyna-zeta/wiki/Misc)
+* [Areas of Application](https://github.com/Xyna-Factory/xyna-zeta/wiki/Areas-of-Application)
+* [Exception Codes](https://github.com/Xyna-Factory/xyna-zeta/wiki/Exception-Codes)
+* [Troubleshooting](https://github.com/Xyna-Factory/xyna-zeta/wiki/Troubleshooting)
 * [Xyna Modeller](https://github.com/GIP-SmartMercial/xyna/wiki/Xyna-Modeller)
