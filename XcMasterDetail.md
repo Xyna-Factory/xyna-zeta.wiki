@@ -4,6 +4,7 @@ XcMasterDetail
 ## Description
 The component is used to show details for a selected entry in a side area. A common use case is displaying information about entries in a [XcTable](https://github.com/Xyna-Factory/xyna-zeta/wiki/XcTable).
 
+## Result
 <img width="1920" alt="Details" src="https://github.com/user-attachments/assets/6de97632-eb67-4c4a-b2a7-ba27f8fd6a28">
 
 ## Hints
