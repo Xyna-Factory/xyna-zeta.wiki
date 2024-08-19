@@ -4,6 +4,8 @@ XcTable
 ## Description
 A table that can be filled by a Workflow or locally. It can be configured to be selectable by user. The selection can be acquired through a selectionmodel.
 
+![XcTable](https://github.com/user-attachments/assets/bd768329-91b5-41f2-8874-3fec62fad260)
+
 ## Attributes
 * `xc-table-datasource`: Central attribute to bind the actual content of rows.
 * `xc-table-allowsort`: enable sorting in header
