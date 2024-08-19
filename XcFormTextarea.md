@@ -4,6 +4,7 @@ XcTextArea
 ## Description
 This component provides a multi-line input field. It's a specialized version of an [XcFormInput](https://github.com/Xyna-Factory/xyna-zeta/wiki/XcFormInput) and can be used and configured in the same way.
 
+## Result
 ![Textarea](https://github.com/user-attachments/assets/e8a7d456-d461-45ce-8c44-930cd57e9fbc)
 
 ## Hints
