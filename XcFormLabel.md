@@ -10,7 +10,7 @@ An `XcFormLabel` is label to be used within forms.
 This component can be used for standalone labels, as well as via an attribute in other form components, see example implementation.
 
 ## Style
-Zeta bietet Attribut-Labels (s. Code-Beispiel) und alleinstehende Labels. Beide sind optisch nahezu identisch, was optische Einheitlichkeit gewährleistet, z.B. wenn nicht Framework-originäre Elemente in ein Formular eingebaut werden oder wenn das zu beschriftende Element ein *ngFor-Array enthält und das Label sich nicht mit wiederholen soll. Optisch sind separate Labels hauptsächlich dadurch von Attribut-Labels zu unterscheiden, dass beim Markieren des beschrifteten Elements kein Farbwechsel stattfindet.
+The standalone variant and the attribute variant are visually nearly identical. This helps to make the GUI look uniformly, e. g. when the element to be labeled is used within a *ngFor loop. However, standalone labels don't change color when being selected.
 
 ## Example Implementation
 
