@@ -7,7 +7,6 @@ Wraps a basic HTML input with some extra features like
 * Value-change observable
 * Validation
 
-### Result
 <img width="283" alt="forminput" src="https://github.com/Xyna-Factory/xyna-zeta/assets/107180330/13923747-ac37-40d5-be83-18c8ac665feb">
 
 ## Hints
