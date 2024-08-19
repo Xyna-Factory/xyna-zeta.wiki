@@ -4,6 +4,8 @@ XcFormAutocomplete
 ## Description
 A field with a value in it, where the value can be selected from a dropdown list. Dependent on how the `XcFormAutocomplete` is configured, it behaves like a typical dropdown field or like an input field with proposed values.
 
+<img width="287" alt="autocomplete" src="https://github.com/Xyna-Factory/xyna-zeta/assets/107180330/18c792bd-ed33-45a9-939b-2bd33681b002">
+
 ## Attributes
 * `xc-form-autocomplete-option`: Input and output to bind the currently selected value to
 * `xc-form-autocomplete-options`: Array containing possible options
@@ -33,7 +35,4 @@ colors: XcOptionItem[] = [{
     value: '#c32'
 }];
 ```
-
-### Result
-<img width="287" alt="autocomplete" src="https://github.com/Xyna-Factory/xyna-zeta/assets/107180330/18c792bd-ed33-45a9-939b-2bd33681b002">
 
