@@ -10,7 +10,7 @@ Material and provide additional functionality for easy communication with a Xyna
   * [Input fields](https://github.com/Xyna-Factory/xyna-zeta/wiki/XcFormInput)
   * Validators
   * [Text Areas](https://github.com/Xyna-Factory/xyna-zeta/wiki/XcFormTextarea)
-  * Labels
+  * [Labels](https://github.com/Xyna-Factory/xyna-zeta/wiki/XcFormLabel)
   * [Autocomplete & Drop Down Menus](https://github.com/Xyna-Factory/xyna-zeta/wiki/XcFormAutocomplete-(and-Dropdown))
   * [Checkboxes](https://github.com/Xyna-Factory/xyna-zeta/wiki/XcCheckbox)
 * [Menus](https://github.com/Xyna-Factory/xyna-zeta/wiki/XcMenu)
