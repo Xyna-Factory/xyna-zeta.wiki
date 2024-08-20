@@ -47,7 +47,7 @@ The directive `[xc-master-detail-opened]` opens the details when `true` is passe
 </xc-master-detail>
 ```
 
-### TypeScript:
+### TypeScript
 ```js
 selectedCar = null;
 
