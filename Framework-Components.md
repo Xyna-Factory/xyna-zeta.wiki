@@ -23,7 +23,7 @@ Material and provide additional functionality for easy communication with a Xyna
 * [Panels](https://github.com/Xyna-Factory/xyna-zeta/wiki/XcPanel)
 * Templates
 * Path Browser
-* Canva
+* Canvas
 * Plot
 * [Stack](https://github.com/Xyna-Factory/xyna-zeta/wiki/XcStack)
 
