@@ -6,15 +6,19 @@ The XcTooltip directive can be used to show additional information (text, an ima
 
 ![Xc-tooltip](https://github.com/user-attachments/assets/ab7dcbac-f02c-44dd-8c46-5a3368a5afe4)
 
-# !!! TODO !!!
-
 ## API
-* `@Input('xc-tooltip') tooltip: string | TemplateRef<any>` text or html template to display
+* `@Input('xc-tooltip') tooltip: string | TemplateRef<any>` Text or html template to display
+* `@Input('xc-tooltip-islabel') tooltipIsLabel: boolean` Flag to control whether the tooltip is a label or a description (relevant for accessibility)
+* `@Input('xc-tooltip-controller') controller: XcTooltipController` Means for binding the XcTooltipDirective to a XcTooltipController
+* `@Input('xc-tooltip-position') position: XcTooltipPosition | XcTooltipPosition[]` Requested position(s) for displaying the tooltip that are tried in the given order
+* `@Input('xc-tooltip-disabled') disabled: boolean` Flag for tooltip display (falsey 'xc-tooltip' leads to same result as 'xc-tooltip-disabled' set to true(
+* `@Input('xc-tooltip-showdelay') showDelay: number` Delay before showing the tooltip in ms
+* `@Input('xc-tooltip-hidedelay') hideDelay: number` Delay before hiding the tooltip in ms
+* `@Input('xc-tooltip-class') tooltipClass: string | string[] | Set<string> | { [key: string]: string }` Additional CSS class(es) to apply
 * ``
 * ``
-* ``
-* ``
-* ``
+
+# !!! TODO !!!
 
 ## Style
 The class _xc-panel_ can be used to show to input fields in one row.
