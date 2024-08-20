@@ -21,8 +21,8 @@ The XcTooltip directive can be used to show additional information (text, an ima
 ### Showing plain text
 ```html
 <xc-button
-    (click)="update()"
-    xc-tooltip="Xyna Factory a product owned by GIP"  
+  (click)="update()"
+  xc-tooltip="Xyna Factory a product owned by GIP"  
 >Update Factory</xc-button>
 ```
 
@@ -33,7 +33,7 @@ The XcTooltip directive can be used to show additional information (text, an ima
 </ng-template>
 
 <xc-button
-    (click)="update()"
-    [xc-tooltip]="xynaFactory"  
+  (click)="update()"
+  [xc-tooltip]="xynaFactory"  
 >Update Factory</xc-button>
 ```
