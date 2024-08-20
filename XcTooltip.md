@@ -15,45 +15,25 @@ The XcTooltip directive can be used to show additional information (text, an ima
 * `@Input('xc-tooltip-showdelay') showDelay: number` Delay before showing the tooltip in ms
 * `@Input('xc-tooltip-hidedelay') hideDelay: number` Delay before hiding the tooltip in ms
 * `@Input('xc-tooltip-class') tooltipClass: string | string[] | Set<string> | { [key: string]: string }` Additional CSS class(es) to apply
-* ``
-* ``
-
-# !!! TODO !!!
-
-## Style
-The class _xc-panel_ can be used to show to input fields in one row.
-
-<img width="414" alt="Drawer" src="https://github.com/user-attachments/assets/89290fec-2b9d-4128-965c-772ffcfaa9a4">
-
-## Usage
-The html page needs an element `<xc-master-detail>` with two children (recommended type: `<xc-panel>`). One of them needs to have the attribute `master` and the other one `detail`, with each child containing the corresponding content to show.
-
-The directive `[xc-master-detail-opened]` opens the details when `true` is passed.
 
 ## Example Implementation
 
-### HTML
+### Showing plain text
 ```html
-<xc-master-detail [xc-master-detail-opened]="selectedCar">
-  <xc-panel master>
-    ...
-  </xc-panel>
-  <xc-panel detail>
-    ...
-  </xc-panel>
-</xc-master-detail>
+<xc-button
+    (click)="update()"
+    xc-tooltip="Xyna Factory a product owned by GIP"  
+>Update Factory</xc-button>
 ```
 
-### TypeScript:
-```js
-selectedCar = null;
+### HTML via a template
+```html
+<ng-template #xynaFactory>
+  <div style="font-size: 60px;">Xyna Factory a product owned by GIP
+</ng-template>
 
-constructor() {
-  this.dsCars.localTableData = {...};
-  this.dsCars.selectionModel.change.subscribe(this.tableSelectionChange.bind(this));
-}
-
-private tableSelectionChange(model) {
-  this.selectedCar = model.selection[0] || null;
-}
+<xc-button
+    (click)="update()"
+    [xc-tooltip]="xynaFactory"  
+>Update Factory</xc-button>
 ```
