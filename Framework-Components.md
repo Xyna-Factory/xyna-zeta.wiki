@@ -18,7 +18,7 @@ Material and provide additional functionality for easy communication with a Xyna
 * Tab Bars
 * [Tables](https://github.com/Xyna-Factory/xyna-zeta/wiki/XcTable)
 * [Tooltips](https://github.com/Xyna-Factory/xyna-zeta/wiki/XcTooltip)
-* Login & Session Handling
+* [Login and Session Handling](https://github.com/Xyna-Factory/xyna-zeta/wiki/Login-and-Session-Handling)
 * [Detail Areas](https://github.com/Xyna-Factory/xyna-zeta/wiki/XcMasterDetail)
 * [Panels](https://github.com/Xyna-Factory/xyna-zeta/wiki/XcPanel)
 * Templates
