@@ -9,18 +9,12 @@ The XcTooltip directive can be used to show additional information (text, an ima
 # !!! TODO !!!
 
 ## API
-* `xc-tooltip` the tooltip to show
-  * determines the master area's behavior when the details are opened
-  * allowed values: _side_ (default), _over_
-  * _side_: the master area shrinks when the details are shown
-  * _over_: the details overlap with the master area and the master area is locked while the details are shown
-* `xc-master-detail-opened` boolean, controls whether the details are shown
-* `xc-master-detail-position`
-  * configures at which side of the master area the details are shown
-  * allowed values: _start_, _end_ (default)
-* `xc-master-detail-side-area-size`
-  * sets the horizontal size of the detail area 
-  * allowed values: _full_, _large_, _half_, _golden_ (default), _small_ (mentioned values sorted from large to small) 
+* `@Input('xc-tooltip') tooltip: string | TemplateRef<any>` text or html template to display
+* ``
+* ``
+* ``
+* ``
+* ``
 
 ## Style
 The class _xc-panel_ can be used to show to input fields in one row.
