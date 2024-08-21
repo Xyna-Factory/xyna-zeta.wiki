@@ -32,26 +32,3 @@ export const ProjectRoutes: Routes = [...]
 ```
 
 For more details see the documentation of the [Navigation bar](https://github.com/Xyna-Factory/xyna-zeta/wiki/Navigation).
-
-## Features of the `auth` component
-
-* TODO
-
-# !!! TODO !!!
-
-Was kann die auth-Komponente?
-Login-Möglichkeit mit User-Credentials oder SmartCard[ siehe dafür](https://gipwiki.gip.com/wiki/Zeta_Framework/Environment)
-Login-Möglichkeit für mehrere Sprachen[ siehe dafür](https://gipwiki.gip.com/wiki/Zeta_Framework/Environment)
-Verwendung einer eigenen Login-Komponenten (s.u.)
-Kommunikation mit dem REST-Backend.
-Automatische Umleitung bei Session Timeout.
-Bei (erneuter) erfolgreicher Anmeldung, Rückkehr zum vorigen Status.
-Management von Rechten.
-Management der Session: http-Cookies/Login/Logout.
-
-Weitere Details unter: [Auth-Service](https://gipwiki.gip.com/wiki/Auth-Service)
-
-Eigene Auth-Komponente
-
-Es ist davon abzuraten, Zeta-Dateien zu bearbeiten, aber manche Projekte verlangen, dass sie eine Login-Möglichkeit mit projektspezifischer Logik und/oder projektspezifischem Style besitzen. Wie dies nichtinvasiv funktioniert:
-Anleitung
