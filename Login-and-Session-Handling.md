@@ -33,6 +33,10 @@ export const ProjectRoutes: Routes = [...]
 
 For more details see the documentation of the [Navigation bar](https://github.com/Xyna-Factory/xyna-zeta/wiki/Navigation).
 
+## Features of the `auth` component
+
+* TODO
+
 # !!! TODO !!!
 
 Was kann die auth-Komponente?
