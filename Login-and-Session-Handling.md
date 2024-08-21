@@ -7,13 +7,27 @@ Starting a Zeta application opens a login dialog and optionally lets the user ch
 ## Hints
 
 * The available login methods and languages are set up in the [environment files](https://github.com/Xyna-Factory/xyna-zeta/wiki/Environment)
-* The authentication component `auth` contains the needed functionality and the api service wraps all http acesses - no manual http requests are necessary
+* The authentication component `auth` contains the needed functionality and the api service wraps all http accesses - no manual http requests are necessary
 
 ## Usage
 
 ### Guard
 
 Zeta provides the Guard `CanActivate`, see `auth.guard.ts`. Depening on success of the login, it decides whether to active the requested root.
+
+### Example Implementation
+
+The routing is set up in `app.routing.ts` as follows:
+```js
+export const AppRoutes: Routes = [
+   { path: '' , children: ProjectRoutes, canActivate: [AuthGuard] },
+   ...ZetaRoutes];
+```
+
+The routes of the [XcMenu](https://github.com/Xyna-Factory/xyna-zeta/wiki/XcMenu) must be added to the `children`. They are to be configured and exported in `newProject.routing.ts`:
+```js
+export const ProjectRoutes: Routes = [...]
+```
 
 # !!! TODO !!!
 
