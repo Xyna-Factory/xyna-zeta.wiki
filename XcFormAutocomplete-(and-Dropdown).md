@@ -13,6 +13,8 @@ A field with a value in it, where the value can be selected from a dropdown list
 * `xc-form-autocomplete-asinput`: Insert a text into the field that is not included in `options`
 
 ## Example Implementation
+
+### HTML
 ```html
 <xc-form-autocomplete
     label="Color"
@@ -22,6 +24,7 @@ A field with a value in it, where the value can be selected from a dropdown list
 ></xc-form-autocomplete>
 ```
 
+### TypeScript
 ```js
 color: string;
 colors: XcOptionItem[] = [{
