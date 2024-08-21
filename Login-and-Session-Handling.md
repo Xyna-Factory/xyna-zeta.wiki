@@ -1,26 +1,21 @@
 ## Description
 
-Starting a Zeta application opens a login dialog and optionally lets the user choose the language. Authentication is possible via credentials or smart card.
+Starting a Zeta application opens a login dialog and optionally lets the user choose the GUI language. Authentication is possible via credentials or smart card.
 
 ![LoginSession0_3_2](https://github.com/user-attachments/assets/cdecd163-7b20-48d6-8692-2e34a484dc76)
 
+## Hints
+
+* The available login methods and languages are set up in the [environment files](https://github.com/Xyna-Factory/xyna-zeta/wiki/Environment)
+* The authentication component `auth` contains the needed functionality and the api service wraps all http acesses - no manual http requests are necessary.
+
+## Usage
+
+### Guard
+
+Zeta provides the Guard `CanActivate`, see `auth.guard.ts`. Depening on the login being successful, it decides whether to active the requested root.
+
 # !!! TODO !!!
-
-Allgemeines
-
-Beim Starten der Applikation öffnet sich ein Login-Fenster. In diesem kann der Benutzer die Sprache der GUI wählen, falls die GUI mehrsprachig angeboten wird.
-Das wohl wichtigste Feature der Login-Maske ist Zweifels ohne das Einloggen, was er entweder mit der Hilfe seiner Daten (credentialsLogin) oder mit einer SmartCard kann.
-Mit welcher Sprache und mit welcher Methode ein Benutzer sich einloggen lann, legt jedes Projekt in der auth-Property der Environment (environment.ts und environment.prod.ts) selbst fest.
-
-Siehe dafür (LINK)
-
-Die Authentifizierungs-Kompontente (auth) gehört zum Zeta Framework und muss nur mit wenigen Codezeilen in die projekteigene Komponente eingebunden werden. Der Api-Service kapselt den http-Service und der Nutzer muss nie direkt auf den http-Service zugreifen.
-
-
-
-Der Guard
-
-Das Zeta Framework bietet den Guard CanActivate, der entscheidet (je nachdem ob der Login erfolgreich war oder nicht) ob die gewünschte Route aktiviert werden darf. Im Zeta Framework ist der Guard unter auth.guard.ts implementiert.
 
 Code
 
