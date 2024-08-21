@@ -7,7 +7,7 @@ Starting a Zeta application opens a login dialog and optionally lets the user ch
 ## Hints
 
 * The available login methods and languages are set up in the [environment files](https://github.com/Xyna-Factory/xyna-zeta/wiki/Environment)
-* The authentication component `auth` contains the needed functionality and the api service wraps all http acesses - no manual http requests are necessary.
+* The authentication component `auth` contains the needed functionality and the api service wraps all http acesses - no manual http requests are necessary
 
 ## Usage
 
