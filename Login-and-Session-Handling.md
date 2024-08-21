@@ -19,6 +19,8 @@ Zeta provides the Guard `CanActivate`, see `auth.guard.ts`. Depening on success 
 
 The routing is set up in `app.routing.ts` as follows:
 ```js
+import { AuthGuard } from '@zeta/auth';
+
 export const AppRoutes: Routes = [
    { path: '' , children: ProjectRoutes, canActivate: [AuthGuard] },
    ...ZetaRoutes];
@@ -29,35 +31,10 @@ The routes of the [XcMenu](https://github.com/Xyna-Factory/xyna-zeta/wiki/XcMenu
 export const ProjectRoutes: Routes = [...]
 ```
 
+For more details see the documentation of the [Navigation bar](https://github.com/Xyna-Factory/xyna-zeta/wiki/Navigation).
+
 # !!! TODO !!!
 
-Code
-
-Um die Authentifizierung nutzen zu können, muss in der projekteigenen Komponente folgendes implementiert werden:
-
-1. Öffnen
-
- app.routing.ts
-
-2. Einfügen
-
-export const AppRoutes: Routes = [
-   { path: '' , children: ProjectRoutes, canActivate: [AuthGuard] },
-   ...ZetaRoutes]; 
-
-3. Unter children sind die Routen des Navigationsmenüs einzutragen. Sie werden in
-
-newProject.routing.ts
-
-konfiguriert und dort als Konstante exportiert:
-
-export const ProjectRoutes: Routes = [...]
-
-Details zur Konfiguration der Navigationsleiste und Routen unter [Zeta Framework/Navigationsleisten](https://gipwiki.gip.com/wiki/Zeta_Framework/Navigationsleisten)
-
-4. Import (falls nicht automatisch)
-
- import { AuthGuard } from '@zeta/auth';
 Was kann die auth-Komponente?
 Login-Möglichkeit mit User-Credentials oder SmartCard[ siehe dafür](https://gipwiki.gip.com/wiki/Zeta_Framework/Environment)
 Login-Möglichkeit für mehrere Sprachen[ siehe dafür](https://gipwiki.gip.com/wiki/Zeta_Framework/Environment)
