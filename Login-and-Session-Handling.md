@@ -13,7 +13,7 @@ Starting a Zeta application opens a login dialog and optionally lets the user ch
 
 ### Guard
 
-Zeta provides the Guard `CanActivate`, see `auth.guard.ts`. Depening on the login being successful, it decides whether to active the requested root.
+Zeta provides the Guard `CanActivate`, see `auth.guard.ts`. Depening on success of the login, it decides whether to active the requested root.
 
 # !!! TODO !!!
 
