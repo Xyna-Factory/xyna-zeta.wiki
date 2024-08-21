@@ -13,6 +13,7 @@ Material and provide additional functionality for easy communication with a Xyna
   * [Labels](https://github.com/Xyna-Factory/xyna-zeta/wiki/XcFormLabel)
   * [Autocomplete & Drop Down Menus](https://github.com/Xyna-Factory/xyna-zeta/wiki/XcFormAutocomplete-(and-Dropdown))
   * [Checkboxes](https://github.com/Xyna-Factory/xyna-zeta/wiki/XcCheckbox)
+* [Navigation](https://github.com/Xyna-Factory/xyna-zeta/wiki/Navigation)
 * [Menus](https://github.com/Xyna-Factory/xyna-zeta/wiki/XcMenu)
 * Lists
 * Tab Bars
