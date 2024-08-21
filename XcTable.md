@@ -15,10 +15,12 @@ A table that can be filled by a Workflow or locally. It can be configured to be 
 * `xc-table-multiselect`: allows the user to select multiple rows.
 
 ## Example Implementation
+### HTML
 ```html
 <xc-table [xc-table-datasource]="datasource" xc-table-allowsort xc-table-allowselect></xc-table>
 ```
 
+### TypScript
 ```js
 dataSource: XcRemoteTableDataSource<XoSomeDatatype>;
 constructor(
