@@ -21,6 +21,15 @@ export const meinNeuesProjektRoutes = RouterModule.forChild(routes);
 
 ## File structure
 
-The Angular CLI creates the root component, called `AppComponent`. It is located in the directory `app`, which contains the content of the project.
+The Angular CLI creates the root component, called `AppComponent`. It's located in the directory `app`, which contains the content of the project.
+
+The following example shows a component `meinNeuesProjektComponent` with two sub pages in separate components `KundenComponent` and `StandorteComponent`.
+
+![Navi](https://github.com/user-attachments/assets/4a95d81d-2d44-4872-ad8f-d7c8526b8956)
+
+This corresponds to the following file structure:
+
+![Navi_Ordnerstruktur](https://github.com/user-attachments/assets/86be1a51-fc6f-4ecb-a45a-e240a8f085d8)
+
 
 # !!! TODO !!! 
