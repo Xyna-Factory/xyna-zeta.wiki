@@ -26,7 +26,7 @@ export const AppRoutes: Routes = [
    ...ZetaRoutes];
 ```
 
-The routes of the [XcMenu](https://github.com/Xyna-Factory/xyna-zeta/wiki/XcMenu) must be added to the `children`. They are to be configured and exported in `newProject.routing.ts`:
+The routes of the [Navigation bar](https://github.com/Xyna-Factory/xyna-zeta/wiki/Navigation) must be added to the `children`. They are to be configured and exported in `newProject.routing.ts`:
 ```js
 export const ProjectRoutes: Routes = [...]
 ```
