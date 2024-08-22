@@ -31,8 +31,24 @@ This corresponds to the following file structure:
 
 ![Navi_Ordnerstruktur](https://github.com/user-attachments/assets/86be1a51-fc6f-4ecb-a45a-e240a8f085d8)
 
-## Adding navigation elements and routs to `routing.ts` files
+## Creating navigation elements and routes to `routing.ts` files
 
+1. Adding the navigation element as a constant
 
+```js
+import { Routes, RouterModule } from '@angular/router';
+ 	
+export const ROUTES = {
+   KUNDEN: 'Kunden',
+   STANDORTE : 'Standorte'
+};
+	
+   
+const routes: Routes = [
+    {  },
+];
+	
+export const meinNeuesProjektRoutes = RouterModule.forChild(routes);
+```
 
 # !!! TODO !!! 
