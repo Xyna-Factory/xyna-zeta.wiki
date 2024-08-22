@@ -51,4 +51,6 @@ const routes: Routes = [
 export const meinNeuesProjektRoutes = RouterModule.forChild(routes);
 ```
 
+While uppercase `KUNDEN` and `STANDORTE` TODO
+
 # !!! TODO !!! 
