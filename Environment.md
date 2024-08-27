@@ -2,7 +2,7 @@
 
 A Zeta project needs environment objects for configuration of aspects like the used Xyna instance, the login method and the languages supported by the GUI.
 
-Zeta distinguishes between environment settings for production and developement. To that end, there need to be two objects of type `ZetaEnvironment` that should be stored in two separate files `environment.ts` and `environment.prod.ts`.
+Zeta distinguishes between environment settings for production and development. To that end, there need to be two objects of type `ZetaEnvironment` that should be stored in two separate files `environment.ts` and `environment.prod.ts`.
 
 ## Example Implementation
 
@@ -30,5 +30,6 @@ export const environment: ZetaEnvironment = {
 ## Creating releases
 
 The Angular project can be built using `npm` to create two versions of the GUI:
+
 * `ng build` developer build, using `environment.ts`
 * `ng build --prod` or `npm run release` production build using, `environment.prod.ts`
