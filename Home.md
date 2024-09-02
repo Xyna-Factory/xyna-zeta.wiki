@@ -10,12 +10,12 @@ Xyna Zeta is part of the [Xyna Modeller](https://github.com/GIP-SmartMercial/xyn
 | a11y | A11yService for accessibility features | 
 | api | API for communication with Xyna | 
 | assets | Assets like fonts and icons | 
-| auth | Athentication functionality (credentials, smart card, etc.)  | 
+| auth | [Athentication functionality (credentials, smart card, etc.)](https://github.com/Xyna-Factory/xyna-zeta/wiki/Login-and-Session-Handling)  | 
 | base | Basic Zeta functionality like key pressing | 
 | i18n | [Localization](https://github.com/Xyna-Factory/xyna-zeta/wiki/I18n) | 
 | nav | Navigation/routing with right management | 
 | styles | Zeta styling | 
-| xc | Library of [Framework Components](https://github.com/Xyna-Factory/xyna-zeta/wiki/Framework-Components) | 
+| xc | [Framework Components](https://github.com/Xyna-Factory/xyna-zeta/wiki/Framework-Components) | 
 
 ### Further Information
 * [Getting Started](https://github.com/Xyna-Factory/xyna-zeta/wiki/Getting-Started)
