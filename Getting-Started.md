@@ -1,4 +1,16 @@
-TODO
+## Description
+
+Zeta is TODO
+
+## Breakdown
+* GUI: TODO
+* Backend: TODO
+
+## Prerequisites
+Ensuring the preconditions to start a new Zeta project is explained in [Prerequisites](https://github.com/Xyna-Factory/xyna-zeta/wiki/Prerequisites)
+
+## First project
+For details see [Setting Up a Project](https://github.com/Xyna-Factory/xyna-zeta/wiki/Setting-Up-a-Project).
 
 ## Tutorials
 Also see the tutorial series on our [YouTube channel](https://www.youtube.com/@XynaTV), in particular:
