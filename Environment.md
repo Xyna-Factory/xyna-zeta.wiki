@@ -33,3 +33,7 @@ The Angular project can be built using `npm` to create two versions of the GUI:
 
 * `ng build` developer build, using `environment.ts`
 * `ng build --prod` or `npm run release` production build using, `environment.prod.ts`
+
+## Authentication
+
+The environment files are also used to set the [Authentication method](https://github.com/Xyna-Factory/xyna-zeta/wiki/Authentication)
