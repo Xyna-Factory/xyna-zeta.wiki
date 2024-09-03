@@ -36,4 +36,4 @@ The Angular project can be built using `npm` to create two versions of the GUI:
 
 ## Authentication
 
-The environment files are also used to set the [Authentication method](https://github.com/Xyna-Factory/xyna-zeta/wiki/Authentication)
+The environment files are also used to set the [Authentication method](https://github.com/Xyna-Factory/xyna-zeta/wiki/Authentication).
