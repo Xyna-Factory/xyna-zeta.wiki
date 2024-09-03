@@ -30,3 +30,6 @@ Material and provide additional functionality for easy communication with a Xyna
 
 ### Dynamic GUIs via Xyna Workflows
 Zeta GUI can also be created dynamically via Xyna Workflows, using [Workflow-Defined UI](https://github.com/Xyna-Factory/xyna-zeta/wiki/Workflow%E2%80%90defined-UI).
+
+### Tutorials
+For an introduction also see the YouTube tutorial [Zeta Components walk-through](https://www.youtube.com/watch?v=uN1PlNAQwuo)
