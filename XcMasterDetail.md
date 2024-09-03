@@ -60,3 +60,6 @@ private tableSelectionChange(model) {
   this.selectedCar = model.selection[0] || null;
 }
 ```
+
+## Tutorials
+The component is also covered in the YouTube tutorial [Zeta Components walk-through](https://www.youtube.com/watch?v=uN1PlNAQwuo).
