@@ -30,3 +30,6 @@ Xyna Zeta is part of the [Xyna Modeller](https://github.com/GIP-SmartMercial/xyn
 * [Exception Codes](https://github.com/Xyna-Factory/xyna-zeta/wiki/Exception-Codes)
 * [Troubleshooting](https://github.com/Xyna-Factory/xyna-zeta/wiki/Troubleshooting)
 * [Xyna Modeller](https://github.com/GIP-SmartMercial/xyna/wiki/Xyna-Modeller)
+
+### Tutorials
+Also see the tutorial videos on the [Xyna YouTube channel](https://www.youtube.com/@XynaTV).
