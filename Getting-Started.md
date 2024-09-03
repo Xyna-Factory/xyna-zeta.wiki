@@ -10,7 +10,7 @@ The GUI is based on the TypeScript framework. It manages aspects like:
 * [Login/session handling](https://github.com/Xyna-Factory/xyna-zeta/wiki/Login-and-Session-Handling)
 * [Navigation](https://github.com/Xyna-Factory/xyna-zeta/wiki/Navigation)
 * [Component classes](https://github.com/Xyna-Factory/xyna-zeta/wiki/Framework-Components)
-* Easy access to a Xyna instance via services. This way, direct REST requests or parsing their results are necessary.
+* Easy access to a Xyna instance via services. This way, direct REST requests or parsing their results are necessary
 
 # Backend
 TODO
