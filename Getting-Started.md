@@ -1,10 +1,19 @@
 ## Description
 
-Zeta is a GUI framework, based on the TypeScript framework [Angular](https://angular.io/docs). It provides easy access to an instance of a Xyna Factory and comes with a large library of versataile components.
+Zeta is a GUI framework, providing easy access to an instance of a Xyna Factory. It comes with a large library of versataile components.
 
 ## Breakdown
-* GUI: TODO
-* Backend: TODO
+Zeta consists of a frontend and a backend part:
+
+### Frontend
+The GUI is based on the TypeScript framework. It manages aspects like:
+* [Login/session handling](https://github.com/Xyna-Factory/xyna-zeta/wiki/Login-and-Session-Handling)
+* [Navigation](https://github.com/Xyna-Factory/xyna-zeta/wiki/Navigation)
+* [Component classes](https://github.com/Xyna-Factory/xyna-zeta/wiki/Framework-Components)
+* Easy access to a Xyna instance via services. This way, direct REST requests or parsing their results are necessary.
+
+# Backend
+TODO
 
 ## Prerequisites
 Ensuring the preconditions to start a new Zeta project is explained in [Prerequisites](https://github.com/Xyna-Factory/xyna-zeta/wiki/Prerequisites)
