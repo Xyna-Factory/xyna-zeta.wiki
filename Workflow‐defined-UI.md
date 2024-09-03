@@ -74,4 +74,4 @@ constructor(private readonly apiService: ApiService) {
 <img alt="workflowDefinedUI" src="https://github.com/Xyna-Factory/xyna-zeta/assets/127193495/0d85cb14-fb17-44a2-ae96-534c6df0d602">
 
 ## Tutorials
-Also see the YouTube tutorial [Workflow-defined UI](https://www.youtube.com/watch?v=JhT9iYLiplQ)
+Also see the YouTube tutorial [Workflow-defined UI](https://www.youtube.com/watch?v=JhT9iYLiplQ).
