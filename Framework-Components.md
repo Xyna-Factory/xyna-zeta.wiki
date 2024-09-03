@@ -1,6 +1,6 @@
 Material and provide additional functionality for easy communication with a Xyna Factory. Furthermore, they help building GUIs with consistent but highly customizable look-and-feel – for instance via styling. While it is recommended to use Zeta components where possible, they can also be combined with plain Angular, components from other frameworks or plain html elements like divs.
 
-### Details about the Zeta components
+## Details about the Zeta components
 * [Trees](https://github.com/Xyna-Factory/xyna-zeta/wiki/XcTree)
 * [Buttons](https://github.com/Xyna-Factory/xyna-zeta/wiki/XcButton)
 * Icons
@@ -28,8 +28,8 @@ Material and provide additional functionality for easy communication with a Xyna
 * Plot
 * [Stack](https://github.com/Xyna-Factory/xyna-zeta/wiki/XcStack)
 
-### Dynamic GUIs via Xyna Workflows
+## Dynamic GUIs via Xyna Workflows
 Zeta GUI can also be created dynamically via Xyna Workflows, using [Workflow-Defined UI](https://github.com/Xyna-Factory/xyna-zeta/wiki/Workflow%E2%80%90defined-UI).
 
-### Tutorials
+## Tutorials
 For an introduction also see the YouTube tutorial [Zeta Components walk-through](https://www.youtube.com/watch?v=uN1PlNAQwuo).
