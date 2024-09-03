@@ -1,6 +1,6 @@
 ## Description
 
-Zeta is TODO
+Zeta is a GUI framework, based on the TypeScript framework [Angular](https://angular.io/docs). It provides easy access to an instance of a Xyna Factory and comes with a large library of versataile components.
 
 ## Breakdown
 * GUI: TODO
