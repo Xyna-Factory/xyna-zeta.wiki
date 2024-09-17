@@ -33,7 +33,7 @@ This corresponds to the following file structure:
 
 ## Creating navigation elements and routes to `routing.ts` files
 
-1. Adding the navigation element as a constant
+### 1) Adding the navigation element as a constant
 
 ```js
 import { Routes, RouterModule } from '@angular/router';
@@ -51,6 +51,18 @@ const routes: Routes = [
 export const meinNeuesProjektRoutes = RouterModule.forChild(routes);
 ```
 
-While uppercase `KUNDEN` and `STANDORTE` TODO
+![NaviZiel](https://github.com/user-attachments/assets/5339cf39-65cc-4568-9231-ad74440f98c2)
 
-# !!! TODO !!! 
+### 2) Adding/exporting the array with the configured routes as constants
+
+#### 2a) Making the project component the root
+
+```js
+const root = 'meinNeuesProjekt';
+```
+
+#### 2b) Setting the start page as the default route
+
+The first entry sets the default route via `redirectTo` to `root`. It is applied when no sub path is given in a called URL.
+
+TODO
