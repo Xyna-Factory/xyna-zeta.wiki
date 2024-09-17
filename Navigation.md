@@ -120,12 +120,12 @@ const ProjektRoutes: Routes = [
        component: meinNeuesProjektComponent,
         	
         children: [{
-           path: ROUTES.KUNDEN,                                                                (-> customers)
+           path: ROUTES.KUNDEN,                                                         // customers)
            redirectTo: ROUTES.KUNDEN + '/',
            pathMatch: 'full'
         },
            {
-               path: ROUTES.KUNDEN + '/:id',                                                   (-> specific customer)
+               path: ROUTES.KUNDEN + '/:id',                                            // specific customer)
                component: KundenComponent }
         ]},
      	
@@ -135,3 +135,30 @@ const ProjektRoutes: Routes = [
 	
 export const meinNeuesProjektRoutes = RouterModule.forChild(routes);
 ```
+
+## Adding the router outlet in app components
+
+The router outlet has to be added to the app component (`app.component.html`)
+
+```html
+<router-outlet></router-outlet>
+```
+
+## Hierarchically structured navigation bar
+
+Even with a flat route hierarchy, there can be sub elements in the navigation bar.
+
+```js
+ navListItems: XcNavListItem[] = [
+   {
+     name: 'Kunde',
+       collapsed: true,       // bestimmt, ob die Kinder bei Webseitenstart geöffnet angezeigt werden (optional; default: true)
+       children: [
+         {link: 'Kunden', name: 'Kundendaten'},
+         {link: 'Standorte', name: 'Standorte'}
+     ]
+   }
+ ];
+```
+
+![NaviHierarchie](https://github.com/user-attachments/assets/812d49fe-f88c-4f6f-970d-4ddc2cd3d072)
