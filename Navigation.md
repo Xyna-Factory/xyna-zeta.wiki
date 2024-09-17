@@ -4,7 +4,7 @@ The Navigation Bar is a tree-like menu for navigating the website.
 
 ## Creating the `routing.ts` files
 
-In the routing files, which end with `routing.ts`, the routes of the website are defined. They have to be created manually for new components. See [File Structure](https://github.com/Xyna-Factory/xyna-zeta/wiki/File-structure) for an overview of the files and directories in a Zeta project.
+In the routing files, named with the postfix `routing.ts`, the routes of the website are defined. They have to be created manually for new components. See [File Structure](https://github.com/Xyna-Factory/xyna-zeta/wiki/File-structure) for an overview of the files and directories in a Zeta project.
 
 It's recommended to use [Visual Studio Code](https://github.com/Xyna-Factory/xyna-zeta/wiki/VS-Code). When doing so, the routing file can be created by right-clicking the component and selecting "Generate Route".
 
