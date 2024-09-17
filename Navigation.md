@@ -65,4 +65,73 @@ const root = 'meinNeuesProjekt';
 
 The first entry sets the default route via `redirectTo` to `root`. It is applied when no sub path is given in a called URL.
 
-TODO
+```js
+import { Routes, RouterModule } from '@angular/router';
+ 	
+const root = 'meinNeuesProjekt';
+ 	
+export const ROUTES = {
+    KUNDEN: 'Kunden',
+    STANDORTE : 'Standorte'
+};
+	 
+	  
+const ProjektRoutes: Routes = [
+    { 
+       path: '' ,
+       redirectTo: root,
+       pathMatch: 'full'
+    },
+ 
+    {
+       path: root,
+       component:......
+];
+	
+export const meinNeuesProjektRoutes = RouterModule.forChild(routes)
+```
+
+#### 2c) Configuration of sub routes
+
+To add sub components in the navigation, their paths (in this case `KUNDEN` and `STANDORTE`) need to be added.
+
+![Navi_Kinder](https://github.com/user-attachments/assets/2866233e-d0e3-4d44-9aee-ebefea2558ac)
+
+```js
+import { Routes, RouterModule } from '@angular/router';
+ 	
+const root = 'meinNeuesProjekt';
+ 	
+export const ROUTES = {
+    KUNDEN: 'Kunden',
+    STANDORTE : 'Standorte'
+};
+	 
+	  
+const ProjektRoutes: Routes = [
+    { 
+       path: '' ,
+       redirectTo: root,
+       pathMatch: 'full'
+    },
+	
+    {
+       path: root,
+       component: meinNeuesProjektComponent,
+        	
+        children: [{
+           path: ROUTES.KUNDEN,                                                                (-> customers)
+           redirectTo: ROUTES.KUNDEN + '/',
+           pathMatch: 'full'
+        },
+           {
+               path: ROUTES.KUNDEN + '/:id',                                                   (-> specific customer)
+               component: KundenComponent }
+        ]},
+     	
+    [Analog für Standorte]
+ ];
+ 
+	
+export const meinNeuesProjektRoutes = RouterModule.forChild(routes);
+```
