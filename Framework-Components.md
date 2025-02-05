@@ -25,7 +25,7 @@ Material and provide additional functionality for easy communication with a Xyna
 * Templates
 * Path Browser
 * Canvas
-* Plot
+* [Plot](https://github.com/Xyna-Factory/xyna-zeta/wiki/XcPlot)
 * [Stack](https://github.com/Xyna-Factory/xyna-zeta/wiki/XcStack)
 
 ## Dynamic GUIs via Xyna Workflows
