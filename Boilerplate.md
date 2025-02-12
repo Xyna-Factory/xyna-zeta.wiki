@@ -52,4 +52,4 @@ To create a delivery build to be used for production, you have to switch to the 
 ```
 
 ## Tutorials
-Creating a simple Zeta project using Boilerplate is covered in the YouTube tutorial [Zeta 2 First Zeta project](https://www.youtube.com/watch?v=dksoQxXpZIo).
+Creating a simple Zeta project using Boilerplate is covered in the YouTube tutorial [First Zeta project](https://www.youtube.com/watch?v=dksoQxXpZIo).
