@@ -51,5 +51,7 @@ To create a delivery build to be used for production, you have to switch to the 
 […]\zeta-boilerplate\script> npm run release
 ```
 
+For more details, see [Creating Delivery Build](https://github.com/Xyna-Factory/xyna/wiki/CreatingDeliveryBuild)
+
 ## Tutorials
 Creating a simple Zeta project using Boilerplate is covered in the YouTube tutorial [First Zeta project](https://www.youtube.com/watch?v=dksoQxXpZIo).
