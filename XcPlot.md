@@ -11,19 +11,8 @@ To-do
 * `To-do`: To-do
 
 ## Example Implementation
-
-### HTML
 ```html
 <xc-plot
   [dataSourceContainer]="plotDataSourceContainer"
 ></xc-plot>
-```
-
-### TypeScript
-```js
-plotDataSourceContainer: XcPlotDataSource;
-
-constructor(...) {
-  this.plotDataSourceContainer = To-do;
-}
 ```
