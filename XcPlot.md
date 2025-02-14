@@ -14,10 +14,16 @@ To-do
 
 ### HTML
 ```html
-To-do
+<xc-plot
+  [dataSourceContainer]="plotDataSourceContainer"
+></xc-plot>
 ```
 
 ### TypeScript
 ```js
-To-do
+plotDataSourceContainer: XcPlotDataSource;
+
+constructor(...) {
+  this.plotDataSourceContainer = To-do;
+}
 ```
