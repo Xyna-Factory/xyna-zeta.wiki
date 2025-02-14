@@ -16,3 +16,5 @@ To-do
   [dataSourceContainer]="plotDataSourceContainer"
 ></xc-plot>
 ```
+
+plotDataSourceContainer is an array of XcPlotDataSource (or a single instance of XcPlotDataSource, which is deprecated, see API.
