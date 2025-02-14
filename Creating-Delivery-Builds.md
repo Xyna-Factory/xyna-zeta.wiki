@@ -22,7 +22,7 @@ The script has optional parameters to overwrite the defaults
 
 ## Configuration in the Script
 
-Some settings are configured within the script or in referenced files
+Some settings are configured within _gruntfile.ts_ or in referenced files
 * _pkg_ – package.json with release version number
 * _appTitle_ – title of the application
 * _appName_ – file name and path for deployment
