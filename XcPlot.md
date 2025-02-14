@@ -2,7 +2,7 @@
 XcPlot
 
 ## Description
-To-do
+The component is used to show plots in a Zeta GUI.
 
 ![Xc-plot-1 cropped](https://github.com/user-attachments/assets/5afcf5c7-e50e-45a7-ae7b-900b444105e7)
 ![Xc-plot-multi-ds-1](https://github.com/user-attachments/assets/fab657f4-edec-4430-b91d-30f5b77c0909)
