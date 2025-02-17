@@ -15,9 +15,3 @@ The component is used to show plots in a Zeta GUI, as illustrated in the followi
 ```
 
 _plotDataSourceContainer_ is an array of _XcPlotDataSource_ (or a single instance of _XcPlotDataSource_, which is deprecated, see API).
-
-## Hints
-To-do
-Die XcPlotComponent bezieht ihre Informationen aus der Property [dataSourceContainer] und die daran gebundenen XcPlotDataSource-Instanzen. Jedes Element in diesem Array repräsentiert dabei ein Plot, wobei das erste Element (also Index = 0) die dominante XcPlotDataSource ist.
-
-Das bedeutet, dass jeder gezeigte Plot in der Komponente zwar seine Daten und sein Styling aus der jeweiligen XcPlotDataSource-Instanz bezieht, aber die Plot-Informationen (X/Y-Achsenbeschriftung, optimaler Zoomwert) bezieht sich nur auf die dominante Instanz.
