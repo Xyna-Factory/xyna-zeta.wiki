@@ -7,116 +7,162 @@
 
 # HowTo: Update to Angular v19
 
-## Angular aktualisieren
-
-### Angular Update Guide
+## 1. Updating Angular
+### 1.1 Review the Update Guide:
 - [[Angular Update Guide](https://angular.dev/update-guide?v=17.0-19.0&l=3)](https://angular.dev/update-guide?v=17.0-19.0&l=3)
 
-### Node.js aktualisieren
-- Installiere **^18.19.1 || ^20.11.1 || ^22.0.0**
-- Empfehlung Node.js v22.14.01 with long-term support
+### 1.2 Important Steps:
+- **Recommended Node.js version:** v22.14.01 (LTS)
+- **Install:** `^18.19.1 || ^20.11.1 || ^22.0.0`
 
-### Angular von v17 auf v18 aktualisieren
+### 1.3 Updating Angular:
+#### Update to Angular v18:
 ```sh
 ng update @angular/core@18 @angular/cli@18
 ```
-- Wähle die Migrationen aus, die du durchführen möchtest:
-  ```
-  (*) [use-application-builder] Migrate application projects to the new build system.
-      (https://angular.dev/tools/cli/build-system-migration)
-  ```
+- Select migrations (use `<space>` to mark, `<a>` for all, `<i>` to invert, `<enter>` to confirm)
+  - `[use-application-builder]` Migration to the new build system ([[Details](https://angular.dev/tools/cli/build-system-migration)](https://angular.dev/tools/cli/build-system-migration))
 
-### Angular Material aktualisieren
 ```sh
 ng update @angular/material@18
 ```
 
-### Angular von v18 auf v19 aktualisieren
+#### Update to Angular v19:
 ```sh
 ng update @angular/core@19 @angular/cli@19
 ```
-- Wähle die Migrationen aus, die du durchführen möchtest:
-  ```
-  (*) [use-application-builder] Migrate application projects to the new build system.
-      (https://angular.dev/tools/cli/build-system-migration)
-  ```
-  ```
-  (*) [provide-initializer] Replaces `APP_INITIALIZER`, `ENVIRONMENT_INITIALIZER` & `PLATFORM_INITIALIZER`
-      respectively with `provideAppInitializer`, `provideEnvironmentInitializer` & `providePlatformInitializer`.
-  ```
+- Select migrations:
+  - `[use-application-builder]` Migration to the new build system
+  - `[provide-initializer]` Replaces `APP_INITIALIZER`, `ENVIRONMENT_INITIALIZER`, `PLATFORM_INITIALIZER` with `provideAppInitializer`, `provideEnvironmentInitializer`, `providePlatformInitializer`
 
-### Angular Material auf v19 aktualisieren
 ```sh
 ng update @angular/material@19
 ```
 
-## Repositorys anpassen
+## 2. Update Dependencies
+- Run `npm outdated` to check for outdated dependencies
+- Compare `package.json` with the `package.json` from **Zeta** and update dependencies accordingly
 
-## Linter aktualisieren
+## 3. Adjust Submodules
+- Update necessary submodules to the correct tags
 
-1. `.eslintrc.json` durch `zeta/lint/root.eslint.config.js` ersetzen.
-2. Anleitung in `root.eslint.config.js` abarbeiten.
-3. In `package.json` nach `.eslintrc.json` suchen und durch `eslint.config.js` ersetzen.
+## 4. Adjust Linter
+- Replace `.eslintrc.json` with `zeta/lint/root.eslint.config.js`
+- Follow instructions in `root.eslint.config.js`
+- Search for `.eslintrc.json` in `package.json` and replace it with `eslint.config.js`
 
-## Abhängigkeiten aktualisieren
-```sh
-npm outdated
-```
-- Siehe `package.json` unter `/Zeta`
+## 5. Update `tsconfig.json`
+- Use `tsconfig.json` from **xfm** as a reference
 
-## `tsconfig.json` aktualisieren
-- Siehe `tsconfig.json` von `xfm`
+## 6. Adjust `angular.json`
+- Use `angular.json` from **xfm** as a reference
 
-## `angular.json` anpassen
-- Siehe `angular.json` von `xfm`
+## 7. Update `browserslist`
+- Use `browserslist` from **xfm** as a reference
 
-## `browserlist` anpassen
-- Siehe `browserlist` von `xfm`
-
-## `index.html` aktualisieren
-- Ersetze folgende Meta-Tag:
+## 8. Update `index.html`
+- Replace:
   ```html
   <meta name="apple-mobile-web-app-capable" content="yes">
   ```
-  durch:
+  with:
   ```html
   <meta name="mobile-web-app-capable" content="yes">
   ```
 
-## SCSS aktualisieren
+## 9. Update SCSS
+### 9.1 Important Changes:
+- `@import` is **deprecated** → [[Details](https://sass-lang.com/documentation/breaking-changes/import/)](https://sass-lang.com/documentation/breaking-changes/import/)
+- Update `projects/xyna/src/styles.scss` (see **xfm**)
 
-### Datei `Projects/xyna/src/styles.scss` aktualisieren
-- Siehe `xfm`
-
-### SCSS-Imports aktualisieren
+### 9.2 Update SCSS Imports (Automatically with Script)
+Run the following script:
 ```sh
 node update-scss-imports.js
 ```
+#### `update-scss-imports.js`
+```js
+const fs = require('fs');
+const path = require('path');
 
-### `@import`-Statements durch `@use` ersetzen.
+const projectRoot = path.resolve(__dirname, 'projects/xyna/src/app');
+const constFilePath = path.resolve(projectRoot, '_const.scss');
 
-### `app/_const.scss` anpassen
-- Siehe `xfm`
+function getRelativePath(filePath) {
+    const relativePath = path.relative(path.dirname(filePath), constFilePath);
+    return relativePath.startsWith('.') ? relativePath : `./${relativePath}`;
+}
 
-### `theme_variable.scss` erstellen
-- Neben `telekom.scss` ablegen (falls nötig, bei Telekom Theme).
+function processDirectory(directory) {
+    fs.readdirSync(directory, { withFileTypes: true }).forEach(dirent => {
+        const fullPath = path.join(directory, dirent.name);
+        if (dirent.isDirectory()) {
+            processDirectory(fullPath);
+        } else if (dirent.isFile() && fullPath.endsWith('.scss')) {
+            updateScssFile(fullPath);
+        }
+    });
+}
 
-### `@use "theme-variables" as *;` zum Telekom-Theme hinzufügen.
+function updateScssFile(filePath) {
+    let content = fs.readFileSync(filePath, 'utf8');
+    const relativePath = getRelativePath(filePath).replace(/\\/g, '/');
 
-### Verbotene Farbvariablen in Komponenten
-- `$color-white`
-- `$color-black`
-- `$color-white-overlay`
-- `$color-black-overlay`
+    const updatedContent = content.replace(
+        /@import ['"]const['"];/g,
+        `@use '${relativePath.replace(/_const.scss$/, 'const')}' as *;`
+    );
 
-## `node_modules` und `package.json` neu erstellen
-```sh
-rm -rf impl/node_modules
-rm package-lock.json
-npm i
+    if (content !== updatedContent) {
+        fs.writeFileSync(filePath, updatedContent, 'utf8');
+        console.log(`Updated: ${filePath}`);
+    }
+}
+
+processDirectory(projectRoot);
+console.log('SCSS import updates completed.');
 ```
 
-## Optional: Migration zur Control Flow Syntax
+### 9.3 Manual Adjustments
+- Replace `@import` with `@use` or `@forward`
+- Adjust `app/_const.scss` (see **xfm**)
+- Do **not** use the following colors in components:
+  - `$color-white`, `$color-black`, `$color-white-overlay`, `$color-black-overlay`
 
-## `Gruntfile` anpassen
-- Siehe `gruntfile` von `xfm`
+**Optional for Telekom Themes:**
+- Create the file `theme_variable.scss` next to `telekom.scss` with the following content:
+  ```scss
+  $color-white: #fff;
+  $color-black: #000;
+  $color-white-overlay: rgba($color-white, .1);
+  $color-black-overlay: rgba($color-black, .1);
+  ```
+- Add the following to **telekom.scss**:
+  ```scss
+  @use "theme-variables" as *;
+  ```
+
+## 10. Adjust `/script` Folder
+- Run `npm outdated`
+- Compare `package.json` in the `/script` folder with **xfm** and update accordingly
+- Adjust `gruntfile.js` based on **xfm Gruntfile.js**
+
+## 11. Optional: Migration to Control Flow Syntax
+- If desired, the new Angular Control Flow syntax can be used
+
+## 12. Refresh Node Modules and Package-Lock
+Run the following commands in the respective directories:
+
+**In the `/impl` folder:**
+```sh
+rm -rf node_modules
+rm package-lock.json
+npm install
+```
+
+**In the `/script` folder:**
+```sh
+rm -rf node_modules
+rm package-lock.json
+npm install
+```
