@@ -12,7 +12,7 @@
 - [[Angular Update Guide](https://angular.dev/update-guide?v=17.0-19.0&l=3)](https://angular.dev/update-guide?v=17.0-19.0&l=3)
 
 ### 1.2 Important Steps:
-- **Recommended Node.js version:** v22.14.01 (LTS)
+- **Recommended Node.js version:** v22.14.0 (LTS)
 - **Install:** `^18.19.1 || ^20.11.1 || ^22.0.0`
 
 ### 1.3 Updating Angular:
@@ -148,7 +148,7 @@ console.log('SCSS import updates completed.');
 - Adjust `gruntfile.js` based on **xfm Gruntfile.js**
 
 ## 11. Migration to Control Flow Syntax
-- If desired, the new Angular Control Flow syntax can be used -> https://angular.dev/reference/migrations/control-flow
+Switch to the new Angular Control Flow Syntax → [Guide](https://angular.dev/reference/migrations/control-flow)
 
 ## 12. Refresh Node Modules and Package-Lock
 Run the following commands in the respective directories:
