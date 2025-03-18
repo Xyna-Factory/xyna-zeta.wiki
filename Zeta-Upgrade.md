@@ -13,7 +13,8 @@
 - [[Angular Update Guide](https://angular.dev/update-guide?v=17.0-19.0&l=3)](https://angular.dev/update-guide?v=17.0-19.0&l=3)
 
 ### Node.js aktualisieren
-- Installiere **Node.js 22.13.1**
+- Installiere **^18.19.1 || ^20.11.1 || ^22.0.0**
+- Empfehlung Node.js v22.14.01 with long-term support
 
 ### Angular von v17 auf v18 aktualisieren
 ```sh
