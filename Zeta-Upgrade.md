@@ -5,7 +5,7 @@
 1. update your `package.json` analogously to `zeta/package.json` and recreate your node-modules
 1. look into the Zeta release notes and perform necessary adjustments due to breaking changes
 
-# HowTo: Update to Angular v19
+# HowTo: Update from Angular v17 to Angular v19
 
 ## 1. Updating Angular
 ### 1.1 Review the Update Guide:
