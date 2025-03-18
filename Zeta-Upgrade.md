@@ -147,8 +147,8 @@ console.log('SCSS import updates completed.');
 - Compare `package.json` in the `/script` folder with **xfm** and update accordingly
 - Adjust `gruntfile.js` based on **xfm Gruntfile.js**
 
-## 11. Optional: Migration to Control Flow Syntax
-- If desired, the new Angular Control Flow syntax can be used
+## 11. Migration to Control Flow Syntax
+- If desired, the new Angular Control Flow syntax can be used -> https://angular.dev/reference/migrations/control-flow
 
 ## 12. Refresh Node Modules and Package-Lock
 Run the following commands in the respective directories:
