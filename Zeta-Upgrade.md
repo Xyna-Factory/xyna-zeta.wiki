@@ -70,12 +70,15 @@ ng update @angular/material@19
   <meta name="mobile-web-app-capable" content="yes">
   ```
 
-## 9. Update SCSS
-### 9.1 Important Changes:
+## 9. Update `app.module.ts`
+- Use `app.module.ts` from **xfm** as a reference
+
+## 10. Update SCSS
+### 10.1 Important Changes:
 - `@import` is **deprecated** → [[Details](https://sass-lang.com/documentation/breaking-changes/import/)](https://sass-lang.com/documentation/breaking-changes/import/)
 - Update `projects/xyna/src/styles.scss` (see **xfm**)
 
-### 9.2 Update SCSS Imports (Automatically with Script)
+### 10.2 Update SCSS Imports (Automatically with Script)
 Run the following script:
 ```sh
 node update-scss-imports.js
@@ -123,7 +126,7 @@ processDirectory(projectRoot);
 console.log('SCSS import updates completed.');
 ```
 
-### 9.3 Manual Adjustments
+### 10.3 Manual Adjustments
 - Replace `@import` with `@use` or `@forward`
 - Adjust `app/_const.scss` (see **xfm**)
 - Do **not** use the following colors in components:
@@ -142,15 +145,15 @@ console.log('SCSS import updates completed.');
   @use "theme-variables" as *;
   ```
 
-## 10. Adjust `/script` Folder
+## 11. Adjust `/script` Folder
 - Run `npm outdated`
 - Compare `package.json` in the `/script` folder with **xfm** and update accordingly
 - Adjust `gruntfile.js` based on **xfm Gruntfile.js**
 
-## 11. Migration to Control Flow Syntax
+## 12. Migration to Control Flow Syntax
 Switch to the new Angular Control Flow Syntax → [Guide](https://angular.dev/reference/migrations/control-flow)
 
-## 12. Refresh Node Modules and Package-Lock
+## 13. Refresh Node Modules and Package-Lock
 Run the following commands in the respective directories:
 
 **In the `/impl` folder:**
