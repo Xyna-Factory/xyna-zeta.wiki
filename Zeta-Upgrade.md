@@ -133,7 +133,7 @@ console.log('SCSS import updates completed.');
   - `$color-white`, `$color-black`, `$color-white-overlay`, `$color-black-overlay`
 
 **Optional for Telekom Themes:**
-- Create the file `theme_variable.scss` next to `telekom.scss` with the following content:
+- Create the file `theme-variables.scss` next to `telekom.scss` with the following content:
   ```scss
   $color-white: #fff;
   $color-black: #000;
