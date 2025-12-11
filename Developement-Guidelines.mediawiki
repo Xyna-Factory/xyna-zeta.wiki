@@ -1,0 +1,106 @@
+Before diving into development with the '''Xyna Zeta''' framework, take time to familiarize yourself with its existing structure and conventions. Zeta is a shared UI component library used across multiple projects (for example, the entire Xyna Modeller GUI is built with Zeta). Understanding the current components, services, and patterns will help ensure any new feature integrates smoothly without duplicating functionality or breaking consistency. The guidelines below outline best practices and principles to follow so that new contributions remain '''generic''', '''configurable''', '''accessible''', and maintain the high quality standards of the Zeta framework.
+
+== Keep Zeta Generic and Configurable ==
+
+Zeta is designed as a generic library – '''avoid hard-coding project-specific logic or values'''. Instead, implement features in a flexible way that can be configured or extended by any application using Zeta. When adding a new component or behavior, ask yourself: can this be reused in a different context or project? If not, refactor to make it more general. Provide '''configuration options''' (e.g. Inputs for components, or settings in services) rather than baking in assumptions that only hold in your current project.
+
+'''Styling:''' This principle also applies to visual styling. '''Do not hardcode colors, fonts, or sizes.''' Always use the predefined style constants and theme variables provided by Zeta (preferably existing ones in the [[styles]] module) instead of fixed values. For example, use the color and spacing variables from the theme (see _const.scss or theme-variables.scss) rather than literal hex codes or pixel values. Hard-coding a color might look fine in a light theme but could make text illegible in the dark theme – by using theme variables, your component will automatically adapt to different themes. Keeping styling generic and centralized ensures that '''theme compatibility''' is preserved and that the look-and-feel remains consistent across the application.
+
+After implementing a change, '''test it outside the originating project''' to verify its generic nature. A good practice is to temporarily integrate your updated component or feature into another environment (for example, insert it into the Xyna Modeller GUI or a minimal [[Boilerplate]] Zeta app) and confirm it works properly. This helps catch any hidden assumptions or dependencies on your main project, and ensures the feature truly works for all Zeta consumers.
+
+== Internationalization (i18n) Keys Format ==
+
+All user-facing text in Zeta must be externalized using the i18n (internationalization) system. When adding new text strings, '''follow the expected format for language keys''' to keep translations organized and clear. Keys should be hierarchical and include contextual information:
+
+* '''Include Context in Keys:''' Prefix keys with the feature, component, or screen name. This provides translators and developers a clue about where the text is used. For example, a generic key like "save" is not as clear as "jobEditor.saveButton.label".
+* '''Use Descriptive, Dot-Separated Naming:''' Zeta keys are typically lowercase, with words separated by dots (.) to form a path. For instance: login.error.invalid_credentials or xcTree.action.expand_all.
+* '''Provide Meaningful Identifiers:''' Avoid using auto-generated or overly abbreviated keys. A key like "lbl12" or "msg5" is not acceptable.
+* '''Consistency:''' Follow the existing patterns in the Zeta project. Check how similar texts are keyed in related modules and stay consistent.
+
+Including context and description in keys is important because it '''prevents ambiguity'''. It also prevents accidentally reusing a key for an unrelated purpose – each key should serve one specific context.
+
+== Accessibility ==
+
+Accessibility is a first-class concern in Zeta – all features and components must be usable by people with disabilities. '''All new features must preserve or enhance accessibility.'''
+
+* Zeta supports screen reader functionality out of the box. Many components are built on Angular Material and include proper ARIA roles and attributes. '''Do not remove or break these ARIA attributes''' in your changes.
+* Always provide textual equivalents for icons or visual-only elements. Use aria-label or hidden text.
+* '''Example – ARIA usage:''' The [[XcCheckbox]] component applies role="checkbox" and aria-checked, so screen readers announce the state correctly.
+* Use [[XcFormLabel]] to label form inputs, and follow similar patterns with other components like [[XcFormInput]].
+* Maintain keyboard support: all interactive elements must be reachable and usable via keyboard.
+* Use the built-in A11yService for focus management and live announcements.
+
+Test your changes with screen readers (like NVDA or VoiceOver) and keyboard-only navigation. Zeta components are expected to remain fully accessible at all times.
+
+== Recommended VS Code Extensions ==
+
+To streamline development and maintain code quality, install the following extensions in VS Code:
+
+* '''Angular Language Service''' – Angular template binding IntelliSense, validation.
+* '''ESLint''' – Displays and auto-fixes lint errors based on Zeta's rules.
+* '''Prettier – Code Formatter''' – Optional, ensures consistent formatting.
+* '''Stylelint''' – Helps maintain SCSS style standards.
+* '''SCSS IntelliSense''' – Autocompletion for SCSS variables and mixins.
+* '''i18n Ally''' – Assists with managing and validating translation keys.
+
+These tools improve consistency, reduce bugs, and help enforce the project’s conventions in real time.
+
+== Examples of Best Practices vs. Pitfalls ==
+
+'''Pitfall: Using HttpClient directly in components'''
+
+''Bad:''
+<syntaxhighlight lang="typescript">
+constructor(private http: HttpClient) { }
+
+this.http.get('/xyna/backend/endpoint').subscribe(result => {
+  this.data = result;
+});
+</syntaxhighlight>
+
+''Good:''
+<syntaxhighlight lang="typescript">
+constructor(private apiService: ApiService) { }
+
+this.apiService.fetchData(params).subscribe(result => {
+  this.data = result;
+});
+</syntaxhighlight>
+
+Use [[ApiService]] instead of HttpClient to ensure consistency and centralize error handling.
+
+'''Pitfall: Extending a component with top-level if/else logic'''
+
+''Bad:''
+<syntaxhighlight lang="typescript">
+export class SpecialButton extends XcButton {
+  onClick() {
+    if (this.specialMode) {
+      this.doSpecialThing();
+    } else {
+      super.onClick();
+    }
+  }
+}
+</syntaxhighlight>
+
+''Good:''
+<syntaxhighlight lang="typescript">
+export class SpecialButton extends XcButton {
+  onClick() {
+    super.onClick();
+    if (this.specialMode) {
+      this.doSpecialThing();
+    }
+  }
+}
+</syntaxhighlight>
+
+Always integrate new behavior cleanly within the base structure. Avoid bypassing existing logic.
+
+== Further Reading ==
+
+* [[Framework Components]] – List and overview of reusable UI elements like [[XcButton]], [[XcFormInput]], [[XcCheckbox]]
+* [[Navigation]] – Explanation of Zeta's routing and rights system
+* [[Accessibility]] – Standards and utilities for screen readers, keyboard navigation, focus control
+* [[I18n]] – Details on translation setup and best practices
