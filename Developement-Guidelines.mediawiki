@@ -153,7 +153,7 @@ Zeta uses its own '''[[i18n]] library''' for translations. When adding user-faci
 
 == Development Environment ==
 
-We recommend using Visual Studio Code (VS Code) as the development environment for working on Xyna Zeta, see [[VS-Code]].
+We recommend using Visual Studio Code ([[VS-Code]]) as the development environment for working on Xyna Zeta, because it can help to make sure some of the coding conventions are automatically applied.
 
 == Examples of Best Practices vs. Pitfalls ==
 
