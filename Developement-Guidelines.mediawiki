@@ -1,4 +1,4 @@
-= Development =
+= UNDER CONSTRUCTION =
 
 Zeta is a core UI framework of Xyna Factory, and maintaining high code quality is essential. This page provides guidelines for developing within the '''Xyna Zeta''' codebase. By adhering to general software engineering principles – '''code reuse''', '''modular design''', and '''minimal redundancy''' – and following established patterns in the Zeta project (an Angular/TypeScript library), developers can ensure consistency and reliability across the framework. The following sections outline these principles in theory and practice, specific patterns from Zeta’s implementation, coding style expectations (inferred from lint rules), and recommendations for a productive development environment in VS Code.
 
