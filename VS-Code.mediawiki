@@ -1,3 +1,5 @@
+= UNDER CONSTRUCTION =
+
 We recommend using Visual Studio Code (VS Code) as the development environment for working on Xyna Zeta. VS Code, combined with the right extensions, can greatly streamline development by catching issues early and providing tools tailored for Angular/TypeScript.
 
 === Recommended VS Code Extensions ===
