@@ -14,7 +14,7 @@ Embracing these concepts leads to cleaner, more reliable code. Below, we detail 
 
 === Code Reuse ===
 
-'''Definition''': *Code reuse* means leveraging existing code (libraries, services, components) instead of writing new code for already solved problems. This involves creating generic utilities or base classes for functionality that multiple parts of the application need, and using them everywhere appropriate.
+'''Definition''': ''Code reuse'' means leveraging existing code (libraries, services, components) instead of writing new code for already solved problems. This involves creating generic utilities or base classes for functionality that multiple parts of the application need, and using them everywhere appropriate.
 
 '''In Zeta''': The framework encourages reuse at every layer. For example, common UI behaviors are implemented once and reused across components. The '''xc''' module contains many ready-made Angular components (prefixed with `Xc`) that wrap base HTML or Material elements with extra features (e.g., [[XcButton]] adds a busy state and ARIA compliance). Developers should use or extend these components rather than creating new ones from scratch. Similarly, common services (like [[ApiService]] for server communication or [[AllyService]] for accessibility) are provided so you don't need to reinvent these mechanisms in each feature.
 
@@ -22,7 +22,7 @@ When adding new functionality, first check if an existing component or service c
 
 === Modular Design ===
 
-'''Definition''': *Modular design* entails structuring the software into separate, independent modules, each handling a distinct concern. This yields components and services that are easier to understand, test, and replace without affecting unrelated parts of the system.
+'''Definition''': ''Modular design'' entails structuring the software into separate, independent modules, each handling a distinct concern. This yields components and services that are easier to understand, test, and replace without affecting unrelated parts of the system.
 
 '''In Zeta''': The project is structured into clearly defined folders/modules, each addressing a specific aspect of the framework. Key modules include:
 
@@ -40,7 +40,7 @@ When developing new features, organize code into the appropriate existing module
 
 === Minimal Redundancy ===
 
-'''Definition''': *Minimal redundancy* (related to the DRY principle – "Don't Repeat Yourself") means avoiding duplicate definitions or repeated logic. Every piece of knowledge or functionality should have a single, authoritative representation in the code.
+'''Definition''': ''Minimal redundancy'' (related to the DRY principle – "Don't Repeat Yourself") means avoiding duplicate definitions or repeated logic. Every piece of knowledge or functionality should have a single, authoritative representation in the code.
 
 '''In Zeta''': Redundancy is reduced by centralizing common logic and using configuration over hard-coding. For example, configuration constants (like theme colors, default settings) are defined in one place (such as a constants file or the '''styles''' and '''assets''' modules) and referenced throughout the framework, rather than duplicating literal values. The project's lint rules and code reviews are geared to catch copy-pasted code – instead, contributors are expected to factor out and '''reuse functions''' or components. If two UI components share a similar pattern, consider abstracting a parent class or reusable sub-component. Zeta's design often uses inheritance or composition to eliminate redundancy: many form components share internal logic via a common base class or by implementing standard Angular interfaces (e.g., many `XcForm...` components implement Angular's `ControlValueAccessor` interface to handle form binding uniformly).
 
@@ -128,11 +128,11 @@ Using braces consistently makes the code diff-friendly and avoids lint warnings.
 * '''No Dead Code:''' Remove any unused variables, import statements, or code that is commented out. The lint rules will flag unused variables/imports. If you are still working on something and not using a variable yet, that’s fine during development, but before committing, remove or use all declared variables. Similarly, do not leave large blocks of commented-out old code; use version control to keep history instead. Each source file should contain only the code that's actively used or meant to be there.
 * '''Avoid `any` and Type Assertions:''' As mentioned earlier, refrain from using any type. If you must, consider a more specific type or at least limit its scope. The lint config likely has `@typescript-eslint/no-explicit-any` rule enabled or at least warns on it. Also avoid excessive type assertions (the `as` keyword or angle-bracket cast) - if the types are correct, you shouldn't need to frequently assert types. Frequent casting can be a sign the type definitions need improvement.
 * '''No Console Logging (in committed code):''' While debugging, you may use `console.log` or `console.error`, but remove these statements before committing. The codebase likely treats console logs as unwanted in production code (and the linter might flag usages of `console.log`). If logging is needed, consider using a logging service that can be turned off or on depending on environment, but generally, library code (like Zeta) should not produce console output except for genuine errors or warnings. In summary: do not leave `console.log`/`debugger` statements in the final code.
-* '''Commenting and Documentation:''' Write comments to explain non-obvious logic, but keep them relevant and up-to-date. Public APIs (exported classes, methods) should have JSDoc comments describing their purpose, parameters, and return values. This is not only helpful for others, but also surfaces in IDE intellisense. The style should be consistent - for example, if other parts of Zeta use JSDoc `/''' ... */` comments, do the same. Inline comments can be used sparingly for complex code sections, but avoid obvious comments (don't write `// loop through list` on a simple for loop, the code speaks for itself). The goal is clear code; comments should supplement that by explaining *why* something is done if it's not immediately evident, or any caveats a developer should know when using that code.
+* '''Commenting and Documentation:''' Write comments to explain non-obvious logic, but keep them relevant and up-to-date. Public APIs (exported classes, methods) should have JSDoc comments describing their purpose, parameters, and return values. This is not only helpful for others, but also surfaces in IDE intellisense. The style should be consistent - for example, if other parts of Zeta use JSDoc `/''' ... */` comments, do the same. Inline comments can be used sparingly for complex code sections, but avoid obvious comments (don't write `// loop through list` on a simple for loop, the code speaks for itself). The goal is clear code; comments should supplement that by explaining ''why'' something is done if it's not immediately evident, or any caveats a developer should know when using that code.
 
 Running the linter locally (`npm run lint`) will catch many of these issues. It's a good practice to run it before pushing changes. The project maintainers expect PRs to conform to the lint rules - addressing style feedback in code review can slow down the process, so it's best to self-enforce these from the start. In summary, consistency is key: write your code to look like the existing code in Zeta. If in doubt, open a few similar files in the project to see how they format things and follow suit.
 
-*(Note: Many style issues can be automatically fixed by the linter or an IDE plugin - see the VS Code section below for suggestions.)*
+'''Note:''' Many style issues can be automatically fixed by the linter or an IDE plugin - see the VS Code section below for suggestions.
 
 === Internationalization (i18n) ===
 
