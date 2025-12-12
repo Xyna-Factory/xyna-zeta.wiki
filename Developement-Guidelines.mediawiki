@@ -151,9 +151,9 @@ Zeta uses its own '''[[i18n]] library''' for translations. When adding user-faci
 * '''Example:''' When creating a new interactive component, ensure it has appropriate ARIA roles, states, and properties. Use the `A11yService` to announce dynamic changes. For instance, if a list is updated asynchronously, you might call `this.a11yService.announce('List updated with 5 new items')` to inform screen reader users.
 * '''Testing:''' Test keyboard navigation and screen reader output for any new UI. The `a11y` module may provide utilities for testing in development.
 
-== Development Environment (VS Code) ==
+== Development Environment ==
 
-We recommend using Visual Studio Code (VS Code) as the development environment for working on Xyna Zeta, see TODO
+We recommend using Visual Studio Code (VS Code) as the development environment for working on Xyna Zeta, see [[VS-Code]].
 
 == Examples of Best Practices vs. Pitfalls ==
 
