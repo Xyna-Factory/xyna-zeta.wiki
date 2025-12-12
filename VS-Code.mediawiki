@@ -1,0 +1,18 @@
+We recommend using Visual Studio Code (VS Code) as the development environment for working on Xyna Zeta. VS Code, combined with the right extensions, can greatly streamline development by catching issues early and providing tools tailored for Angular/TypeScript.
+
+=== Recommended VS Code Extensions ===
+
+Install these well-maintained extensions to align with Zeta's conventions:
+
+1.  '''ESLint''' (by Microsoft): Provides real-time linting and auto-fixing for JavaScript/TypeScript based on the project's `.eslintrc` rules. It underlines errors and warnings as you type and can fix many issues on save.
+2.  '''Angular Language Service''' (by Angular): Offers advanced IntelliSense, error checking, and navigation for Angular templates and TypeScript. Essential for catching template binding errors and getting autocomplete for component selectors (like `<xc-button>`).
+3.  '''SCSS IntelliSense''' (by mrmlnc): Provides autocomplete, syntax highlighting, and linting for SCSS files. Helps maintain consistent styling, especially if the project uses specific SCSS variables or mixins from the `styles` module.
+4.  '''EditorConfig for VS Code''' (by EditorConfig): Ensures your editor adheres to the project's basic formatting settings (indent style, line endings, etc.) defined in an `.editorconfig` file, promoting consistency across different editors and IDEs.
+5.  '''Prettier - Code formatter''' (by Prettier): If the project uses Prettier for formatting, this extension can automatically format your code on save. Ensure its configuration aligns with the project's ESLint rules (often managed via `eslint-config-prettier`).
+
+=== Workspace Settings ===
+
+Configure your VS Code workspace for optimal productivity:
+*   Enable `"editor.formatOnSave": true` and set the default formatter to `esbenp.prettier-vscode` (if using Prettier) or let the ESLint extension handle fixes via `"editor.codeActionsOnSave": { "source.fixAll.eslint": true }`.
+*   Enable `"files.trimTrailingWhitespace": true` and `"files.insertFinalNewline": true` to automatically clean up trailing spaces and ensure files end with a newline.
+*   Check if the repository includes a `.vscode` folder with recommended settings (`settings.json`) or extensions (`extensions.json`) and apply them.
