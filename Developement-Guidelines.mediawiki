@@ -18,21 +18,13 @@ Embracing these concepts leads to more reliable/maintainable code that is easier
 
 '''In Zeta''': The framework encourages reuse at every layer. For example, common UI behaviors are implemented once and reused across components. The '''xc''' module contains many ready-made Angular components (prefixed with `Xc`) that wrap base HTML or Material elements with extra features for convenient use in combination with the Xyna Factory. Developers should use or extend these components rather than creating new ones from scratch. Similarly, common services (like [[ApiService]] for server communication) are provided so you don't need to implement these mechanisms in each feature.
 
-When adding new functionality, first check if an existing component or service can be utilized or extended. If similar logic exists in the codebase, '''refactor it into a shared helper''' instead of duplicating it. For instance, if two components require the same data transformation, that logic can be moved into a method in a shared service or utility function which both components call – ensuring that a fix or change updates all usages.
+When adding new functionality, first check if an existing component or service can be utilized or extended. If similar logic exists in the codebase, refactor it into a shared helper instead of duplicating it. For instance, if two components require the same data transformation, that logic can be moved into a method in a shared service or utility function which both components call – ensuring that a fix or change updates all usages.
 
 === Modular Design ===
 
 '''Definition''': ''Modular design'' entails structuring the software into separate, independent modules, each handling a distinct concern. This yields components and services that are easier to understand, test, and replace without affecting unrelated parts of the system.
 
-'''In Zeta''': The project is structured into clearly defined folders/modules, each addressing a specific aspect of the framework. Key modules include:
-
-* '''[[a11y]]''': Accessibility features (centralized in `A11yService` for focus management, screen-reader support, etc.)
-* '''[[api]]''': Communication with the Xyna Factory backend (the "typed Xyna API" classes for data models and service calls)
-* '''[[auth]]''': Authentication and session management (login dialog, credential & smart card handling)
-* '''[[nav]]''': Navigation and routing with rights management (for controlling UI routes and access permissions)
-* '''[[i18n]]''': Localization (translation utilities and language switching support)
-* '''[[styles]]''': Styling (shared SCSS styles, theming constants, ensuring consistent look and feel)
-* '''[[xc]]''': Framework components (reusable UI components like forms, buttons, tables, etc., often built atop Angular Material)
+'''In Zeta''': The project is structured into clearly defined folders/modules, each addressing a specific aspect of the framework. Key modules include [[ApiService|api]] (communication with Xyna), [[i18n]] (localization) and [[Framework-Components|xc]] (framework components). See [https://github.com/Xyna-Factory/xyna-zeta/wiki Zeta main page] for more details.
 
 Each module encapsulates related functionality, enforcing separation of concerns. For example, navigation logic resides in the `nav` module and does not directly depend on how authentication is implemented in `auth` – they interact through well-defined APIs. This modular layout makes the codebase easier to navigate and allows development of one area (say, adding a new UI component in `xc`) without unintended side-effects on others.
 
