@@ -1,22 +1,22 @@
 = UNDER CONSTRUCTION =
 
-Zeta is a core UI framework of Xyna Factory, and maintaining high code quality is essential. This page provides guidelines for developing within the '''Xyna Zeta''' codebase. By adhering to general software engineering principles – '''code reuse''', '''modular design''', and '''minimal redundancy''' – and following established patterns in the Zeta project (an Angular/TypeScript library), developers can ensure consistency and reliability across the framework. The following sections outline these principles in theory and practice, specific patterns from Zeta’s implementation, coding style expectations (inferred from lint rules), and recommendations for a productive development environment in VS Code.
+This article describes why it's important to maintain high code quality in the Angular/TypeScript library ''Xyna Zeta'' and provides guidelines to achieve this. By adhering to general software engineering principles and following established patterns in the Zeta project, developers can ensure consistency and reliability across the framework. The following sections outline these principles in theory and practice, specific patterns from Zeta’s implementation, coding style expectations and recommendations for a productive development environment in VS Code.
 
 == General Principles ==
 
-Effective Zeta development rests on fundamental software design principles that improve maintainability and clarity:
+Zeta development rests on fundamental software design principles that improve maintainability and clarity, including:
 
-* '''Code Reuse''': Write code in a way that avoids duplication by reusing existing solutions or abstracting common logic.
-* '''Modular Design''': Design components and services with a single, well-defined purpose, and organize the project into distinct modules or sections.
-* '''Minimal Redundancy''': Prevent redundant code and data definitions; use centralized sources of truth and factor out repeated patterns.
+* '''Code Reuse''': Write code in a way that avoids duplication by reusing existing solutions or abstracting common logic
+* '''Modular Design''': Design components and services with a single, well-defined purpose, and organize the project into distinct modules or sections
+* '''Minimal Redundancy''': Prevent redundant code and data definitions, use centralized sources of truth and factor out repeated patterns
 
-Embracing these concepts leads to cleaner, more reliable code. Below, we detail each principle and illustrate how they apply to Zeta’s architecture.
+Embracing these concepts leads to more reliable/maintainable code that is easier to understand and expand. Below, we explain these principles and illustrate how they apply to Zeta’s architecture.
 
 === Code Reuse ===
 
 '''Definition''': ''Code reuse'' means leveraging existing code (libraries, services, components) instead of writing new code for already solved problems. This involves creating generic utilities or base classes for functionality that multiple parts of the application need, and using them everywhere appropriate.
 
-'''In Zeta''': The framework encourages reuse at every layer. For example, common UI behaviors are implemented once and reused across components. The '''xc''' module contains many ready-made Angular components (prefixed with `Xc`) that wrap base HTML or Material elements with extra features (e.g., [[XcButton]] adds a busy state and ARIA compliance). Developers should use or extend these components rather than creating new ones from scratch. Similarly, common services (like [[ApiService]] for server communication or [[AllyService]] for accessibility) are provided so you don't need to reinvent these mechanisms in each feature.
+'''In Zeta''': The framework encourages reuse at every layer. For example, common UI behaviors are implemented once and reused across components. The '''xc''' module contains many ready-made Angular components (prefixed with `Xc`) that wrap base HTML or Material elements with extra features for convenient use in combination with the Xyna Factory. Developers should use or extend these components rather than creating new ones from scratch. Similarly, common services (like [[ApiService]] for server communication) are provided so you don't need to implement these mechanisms in each feature.
 
 When adding new functionality, first check if an existing component or service can be utilized or extended. If similar logic exists in the codebase, '''refactor it into a shared helper''' instead of duplicating it. For instance, if two components require the same data transformation, that logic can be moved into a method in a shared service or utility function which both components call – ensuring that a fix or change updates all usages.
 
