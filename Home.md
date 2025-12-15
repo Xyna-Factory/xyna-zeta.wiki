@@ -8,7 +8,7 @@ Xyna Zeta is part of the [Xyna Modeller](https://github.com/GIP-SmartMercial/xyn
 | Folder | Explanation |
 | ------------- | ------------- |
 | a11y | A11yService for accessibility features | 
-| api | API for communication with Xyna | 
+| api | [API for communication with Xyna](https://github.com/Xyna-Factory/xyna-zeta/wiki/ApiService) | 
 | assets | Assets like fonts and icons | 
 | auth | [Athentication functionality (credentials, smart card, etc.)](https://github.com/Xyna-Factory/xyna-zeta/wiki/Login-and-Session-Handling)  | 
 | base | Basic Zeta functionality like key pressing | 
