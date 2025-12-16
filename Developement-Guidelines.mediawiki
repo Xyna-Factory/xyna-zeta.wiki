@@ -122,7 +122,7 @@ Using braces consistently makes the code diff-friendly and avoids lint warnings.
 * '''No Dead Code:''' Remove any unused variables, import statements, or code that is commented out. If you are still working on something and not using a variable yet, that’s fine during development, but before committing (or at least before initiating a pull-request), remove or use all declared variables. Similarly, do not leave large blocks of commented-out old code; use version control to keep history instead. Each source file should contain only the code that's actively used or meant to be there.
 * '''Avoid Type Assertions:''' Do not only refrain from using the ''any'', but also avoid excessive type assertions (the ''as'' keyword or angle-bracket cast) - if the types are correct, you shouldn't need to frequently assert types. Frequent casting can be a sign the type definitions need improvement.
 * '''No Console Logging (in committed code):''' While debugging, you may use ''console.log'' or ''console.error'', but remove these statements before committing. The codebase likely treats console logs as unwanted in production code. If logging is needed, consider using a logging service that can be turned off or on depending on environment, but generally, library code (like Zeta) should not produce console output except for genuine errors or warnings.
-* '''Commenting and Documentation:''' Write comments to explain non-obvious logic, but keep them relevant and up-to-date. Public APIs (exported classes, methods) should have JSDoc comments describing their purpose, parameters, and return values. This is not only helpful for others, but also surfaces in IDE intellisense. The style should be consistent - for example, if other parts of Zeta use JSDoc `/''' ... */` comments, do the same. Inline comments can be used sparingly for complex code sections, but avoid obvious comments (don't write ''// loop through list'' on a simple for loop, the code speaks for itself). The goal is clear code; comments should supplement that by explaining ''why'' something is done if it's not immediately evident, or any caveats a developer should know when using that code. But in case verbose explanations are necessary it's often better to simplify your code, instead.
+* '''Commenting and Documentation:''' Write comments to explain non-obvious logic, but keep them relevant and up-to-date. Public APIs (exported classes, methods) should have JSDoc comments describing their purpose, parameters, and return values. This is not only helpful for others, but also surfaces in IDE intellisense. The style should be consistent - for example, if other parts of Zeta use JSDoc comments, do the same. Inline comments can be used sparingly for complex code sections, but avoid obvious comments (don't write ''// loop through list'' on a simple for loop, the code speaks for itself). The goal is clear code; comments should supplement that by explaining ''why'' something is done if it's not immediately evident, or any caveats a developer should know when using that code. But in case verbose explanations are necessary it's often better to simplify your code, instead.
 
 Running the linter locally (''npm run lint'') will catch many of these issues. It's a good practice to run it before pushing changes. The project maintainers expect pull requests to conform to the lint rules - addressing style feedback in code review can slow down the process, so it's best to self-enforce these from the start. In summary, consistency is key: Write your code to look like the existing code in Zeta. If in doubt, open a few similar files in the project to see how they format things and follow suit.
 
@@ -187,7 +187,7 @@ export class ComponentA {
 
 '''Scenario:''' You need a dropdown selector.
 
-*   '''Bad Practice''': Creating a custom `<select>` component from scratch, missing built-in accessibility and form integration.
+*   '''Bad Practice''': Creating a custom ''<select>'' component from scratch, missing built-in accessibility and form integration.
 *   '''Good Practice:''' Use or extend the existing [[XcFormAutocomplete]] or [[XcDropdown]] component.
 
 ```html
@@ -199,8 +199,8 @@ export class ComponentA {
 
 '''Scenario:''' Writing a new service method to fetch data.
 
-*   '''Bad Practice:''' Inconsistent style, poor error handling, not using `ApiService`.
-*   '''Good Practice:''' Follow Zeta's conventions: use `ApiService`, return an `Observable`, handle errors centrally.
+*   '''Bad Practice:''' Inconsistent style, poor error handling, not using ''ApiService''.
+*   '''Good Practice:''' Follow Zeta's conventions: use ''ApiService'', return an ''Observable'', handle errors centrally.
 
 ```typescript
 // BAD
@@ -226,7 +226,7 @@ fetchData(id: number): Observable<Data> {
 
 '''Scenario:''' You need to add a new, optional visualization mode to an existing chart component (`XcChart`).
 
-*   '''Bad Practice:''' Adding a large `if (newMode)` block at the top of the component's main method that completely circumvents the existing rendering logic, leading to code duplication and maintenance burden.
+*   '''Bad Practice:''' Adding a large ''if (newMode)'' block at the top of the component's main method that completely circumvents the existing rendering logic, leading to code duplication and maintenance burden.
 ```typescript
 // BAD: Circumventing existing logic
 renderChart(data: Data) {
@@ -252,7 +252,7 @@ renderChart(data: Data) {
     this.drawChart(chartConfig);
 }
 ```
-'''Lesson:''' When enhancing an existing component, strive to '''integrate''' your changes into the existing flow. Use configuration, inheritance, or overrides of specific protected methods rather than creating parallel execution paths with `if-else` at the top level. This keeps the component maintainable and cohesive.
+'''Lesson:''' When enhancing an existing component, strive to '''integrate''' your changes into the existing flow. Use configuration, inheritance, or overrides of specific protected methods rather than creating parallel execution paths with ''if-else'' at the top level. This keeps the component maintainable and cohesive.
 
 == Further Reading ==
 * [Home · Xyna-Factory/xyna-zeta Wiki](https://github.com/Xyna-Factory/xyna-zeta/wiki) - Main wiki page
