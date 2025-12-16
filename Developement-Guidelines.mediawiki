@@ -189,7 +189,7 @@ export class ComponentA {
 '''Scenario:''' You need a dropdown selector.
 
 *   '''Bad Practice''': Creating a custom ''<select>'' component from scratch, missing built-in accessibility and form integration.
-*   '''Good Practice:''' Use or extend the existing [[XcFormAutocomplete]] or [[XcDropdown]] component.
+*   '''Good Practice:''' Use or extend the existing ''XcFormAutocomplete'' or ''XcDropdown'' component.
 
 ```html
 <!-- GOOD: Using framework component -->
