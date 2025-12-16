@@ -131,7 +131,7 @@ Running the linter locally (''npm run lint'') will catch many of these issues. I
 
 === Localization (i18n) ===
 
-Zeta uses its own '''[[i18n]] library''' for translations. When adding user-facing text, '''always use translation keys''' instead of hard-coded strings.
+Zeta uses its own [[i18n]] library for translations. When adding user-facing text, always use translation keys instead of hard-coded strings.
 
 * '''Format of Language Keys:''' Keys follow a hierarchical structure to provide context and avoid collisions: ''context.some.key''. For example, a button in the order module might have the key ''order.list.refreshButton''. The '''context''' (e.g., ''order'') typically corresponds to a module or a major feature area. This structure makes it clear where the text is used and helps translators understand the context, which is crucial for accurate translations.
 * '''Why Include Context?''' A word can have different meanings in different contexts (e.g., "Order" can be a noun or a verb). Including the context in the key prevents ambiguity and ensures the correct translation is used. It also helps organizing the translation files logically.
