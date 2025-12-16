@@ -130,20 +130,20 @@ Running the linter locally (''npm run lint'') will catch many of these issues. I
 
 '''Note:''' Many style issues can be automatically fixed by the linter or an IDE plugin - see the VS Code section below for suggestions.
 
-=== Internationalization (i18n) ===
+=== Localization (i18n) ===
 
 Zeta uses its own '''[[i18n]] library''' for translations. When adding user-facing text, '''always use translation keys''' instead of hard-coded strings.
 
-* '''Format of Language Keys:''' Keys follow a hierarchical structure to provide context and avoid collisions: `context.some.key`. For example, a button in the order module might have the key `order.list.refreshButton`. The '''context''' (e.g., `order`) typically corresponds to a module or a major feature area. This structure makes it clear where the text is used and helps translators understand the context, which is crucial for accurate translations.
-* '''Why Include Context?''' A word can have different meanings in different contexts (e.g., "Order" can be a noun or a verb). Including the context in the key prevents ambiguity and ensures the correct translation is used. It also helps organize the translation files logically.
-* '''How to Use:''' In TypeScript, inject the `T18nService` and use its `translate` method. In templates, use the `xcTranslate` pipe or directive provided by Zeta. Always add new keys to the appropriate language files (e.g., `en.json`) in the `i18n` module.
+* '''Format of Language Keys:''' Keys follow a hierarchical structure to provide context and avoid collisions: ''context.some.key''. For example, a button in the order module might have the key ''order.list.refreshButton''. The '''context''' (e.g., ''order'') typically corresponds to a module or a major feature area. This structure makes it clear where the text is used and helps translators understand the context, which is crucial for accurate translations.
+* '''Why Include Context?''' A word can have different meanings in different contexts (e.g., "Order" can be a noun or a verb). Including the context in the key prevents ambiguity and ensures the correct translation is used. It also helps organizing the translation files logically.
+* '''How to Use:''' In TypeScript, inject the ''T18nService'' and use its ''translate'' method. In templates, use the ''xcTranslate'' pipe or directive provided by Zeta. Always add new keys to the appropriate language files (e.g., ''en.json'') in the ''i18n'' module.
 
 === Accessibility (a11y) ===
 
-'''Accessibility is a non-negotiable requirement''' for all components and features in Zeta. The framework includes an '''[[a11y]] module''' to support this.
+'''Accessibility is a requirement''' for all components and features in Zeta. The framework includes an '''[[a11y]] module''' to support this.
 
 * '''Importance:''' Ensuring the UI is usable by people with disabilities (e.g., screen reader users, keyboard-only users) is a core responsibility. All new features must maintain or improve accessibility.
-* '''Screen Reader Functionality:''' Zeta components manage ARIA attributes, focus trapping, and live announcements via services like `A11yService`. For example, when a modal dialog opens, the `A11yService` can move focus into the dialog and trap it there, while also announcing the dialog's title to screen readers.
+* '''Screen Reader Functionality:''' Zeta components manage ARIA attributes, focus trapping, and live announcements via services like ''I18n|A11yService''. For example, when a modal dialog opens, the ''A11yService'' can move focus into the dialog and trap it there, while also announcing the dialog's title to screen readers.
 * '''Example:''' When creating a new interactive component, ensure it has appropriate ARIA roles, states, and properties. Use the `A11yService` to announce dynamic changes. For instance, if a list is updated asynchronously, you might call `this.a11yService.announce('List updated with 5 new items')` to inform screen reader users.
 * '''Testing:''' Test keyboard navigation and screen reader output for any new UI. The `a11y` module may provide utilities for testing in development.
 
