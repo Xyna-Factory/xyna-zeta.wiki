@@ -23,7 +23,6 @@ Xyna Zeta is part of the [Xyna Modeller](https://github.com/GIP-SmartMercial/xyn
 * [Setting Up a Zeta Project](https://github.com/Xyna-Factory/xyna-zeta/wiki/Setting-Up-a-Project)
 * [Data Model](https://github.com/Xyna-Factory/xyna-zeta/wiki/Data-Model)
 * [Framework Components](https://github.com/Xyna-Factory/xyna-zeta/wiki/Framework-Components)
-* [Development](https://github.com/Xyna-Factory/xyna-zeta/wiki/Development)
 * [Configuration via Xyna Properties](https://github.com/Xyna-Factory/xyna-zeta/wiki/Configuration)
 * [Misc](https://github.com/Xyna-Factory/xyna-zeta/wiki/Misc)
 * [Areas of Application](https://github.com/Xyna-Factory/xyna-zeta/wiki/Areas-of-Application)
@@ -33,3 +32,8 @@ Xyna Zeta is part of the [Xyna Modeller](https://github.com/GIP-SmartMercial/xyn
 
 ### Tutorials
 Also see the tutorial videos on the [Xyna YouTube channel](https://www.youtube.com/@XynaTV).
+
+### Contribution
+We invite you to contribute to Zeta's developement. To get started, refer to the following sources:
+* [Developer Collaboration](https://github.com/Xyna-Factory/xyna-zeta/wiki/Developer-Collaboration)
+* [Developement Guidelines](https://github.com/Xyna-Factory/xyna-zeta/wiki/Developement-Guidelines)
