@@ -144,8 +144,8 @@ Zeta uses its own '''[[i18n]] library''' for translations. When adding user-faci
 
 * '''Importance:''' Ensuring the UI is usable by people with disabilities (e.g., screen reader users, keyboard-only users) is a core responsibility. All new features must maintain or improve accessibility.
 * '''Screen Reader Functionality:''' Zeta components manage ARIA attributes, focus trapping, and live announcements via services like [[I18n|A11yService]]. For example, when a modal dialog opens, the ''A11yService'' can move focus into the dialog and trap it there, while also announcing the dialog's title to screen readers.
-* '''Example:''' When creating a new interactive component, ensure it has appropriate ARIA roles, states, and properties. Use the `A11yService` to announce dynamic changes. For instance, if a list is updated asynchronously, you might call `this.a11yService.announce('List updated with 5 new items')` to inform screen reader users.
-* '''Testing:''' Test keyboard navigation and screen reader output for any new UI. The `a11y` module may provide utilities for testing in development.
+* '''Example:''' When creating a new interactive component, ensure it has appropriate ARIA roles, states, and properties. Use the ''A11yService'' to announce dynamic changes. For instance, if a list is updated asynchronously, you might call ''this.a11yService.announce('List updated with 5 new items')'' to inform screen reader users.
+* '''Testing:''' Test keyboard navigation and screen reader output for any new UI. The ''a11y'' module may provide utilities for testing in development.
 
 == Development Environment ==
 
