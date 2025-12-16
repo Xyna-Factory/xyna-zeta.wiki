@@ -149,7 +149,7 @@ Zeta uses its own '''[[i18n]] library''' for translations. When adding user-faci
 
 == Development Environment ==
 
-We recommend using Visual Studio Code as the development environment for working on Xyna Zeta, because it can help to make sure some of the coding conventions are automatically applied. To help with this, we recommend certain plugins / workspace configurations, see ([[VS-Code| developement using VS Code]]).
+We recommend using Visual Studio Code as the development environment for working on Xyna Zeta, because it can help to make sure some of the coding conventions are automatically applied. To help with this, we recommend certain plugins / workspace configurations, see [[VS-Code| developement using VS Code]].
 
 == Examples of Best Practices vs. Pitfalls ==
 
@@ -159,7 +159,7 @@ To solidify the guidelines above, here are some concrete examples drawn in conte
 
 '''Scenario:''' Two components need to fetch a list of items from the backend and perform the same processing on the data.
 
-*   '''Bad Practice''': Each component independently implements the data fetch and processing using plain `HttpClient`. This leads to duplicate code, making maintenance harder and increasing the chance of inconsistency or bugs.
+*   '''Bad Practice''': Each component independently implements the data fetch and processing using plain ''HttpClient''. This leads to duplicate code, making maintenance harder and increasing the chance of inconsistency or bugs.
 *   '''Good Practice:''' Use the shared [[ApiService]]. Centralize the data fetching and processing logic there. Components call the service method.
 
 ```typescript
