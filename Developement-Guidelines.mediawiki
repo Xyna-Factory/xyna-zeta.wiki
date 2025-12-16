@@ -14,7 +14,7 @@ Embracing these concepts leads to more reliable/maintainable code that is easier
 
 === Code Reuse ===
 
-'''Definition''': ''Code reuse'' means leveraging existing code (libraries, services, components) instead of writing new code for already solved problems. This involves creating generic utilities or base classes for functionality that multiple parts of the application need, and using them everywhere appropriate.
+'''Definition''': ''Code reuse'' means leveraging existing present code (libraries, services, components) instead of writing new code for already solved problems. This involves creating generic utilities or base classes for functionality that multiple parts of the application need, and using them everywhere appropriate.
 
 '''In Zeta''': The framework encourages reuse at every layer. For example, common UI behaviors are implemented once and reused across components. The [[Framework-Components|xc module]] contains many ready-made Angular components (prefixed with ''Xc'') that wrap base HTML or Material elements with extra features for convenient use in combination with the Xyna Factory. Developers should use or extend these components rather than creating new ones from scratch. Similarly, common services (like [[ApiService]] for server communication) are provided so you don't need to implement these mechanisms in each feature.
 
