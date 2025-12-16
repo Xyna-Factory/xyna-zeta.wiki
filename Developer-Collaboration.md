@@ -7,6 +7,7 @@ If you want to collaborate and to enhance Zeta, it's easiest to follow these ins
 * create a feature branch for your feature (inside your fork), check it out (GitHub makes this easy as the CLI commands will be generated for you) and start coding
 * as soon as you're done, commit your work and make a pull request
 * we will review your code, make comments or approve and merge it
+* make sure your contributions meet the [Developement Guidelines](https://github.com/Xyna-Factory/xyna-zeta/wiki/Developement-Guidelines)
 
 ## Hints
 * We love clean code (follow the lint rules - run `npm run lint` to check)
