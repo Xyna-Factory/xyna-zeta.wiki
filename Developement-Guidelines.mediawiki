@@ -256,5 +256,5 @@ renderChart(data: Data) {
 
 == Further Reading ==
 * [[Developer Collaboration]] - General collaboration norms for the Zeta project.
-* [[VS-Code]] Tipps for configuring the IDE and installing plugins
+* [[VS-Code]] - Tipps for configuring the IDE and installing plugins
 * [https://angular.dev/style-guide Angular coding style guide]
