@@ -58,9 +58,9 @@ Zeta is used by multiple projects as a shared library, so it must remain generic
 
 * '''No project-specific logic:''' Do not embed assumptions or constants that only make sense in your own project's context. For instance, if your project has a special workflow, don't bake those details into Zeta. Instead, design an extension point (like an output event, a callback, or a configurable setting) that allows project-specific code to hook in outside of Zeta. Keep the Zeta default behavior neutral and flexible. As a rule of thumb: if some code only makes sense for one particular application, it probably doesn't belong in the core framework.
 * '''Use configuration and dependency injection:''' Provide options for behavior where appropriate. For example, if adding a feature to a component (say, a max length for [[XcFormInput]]), make it an ''@Input property'' so that different applications can configure it as needed, instead of fixing a value in code. Zeta relies on Angular's dependency injection for swapping implementations; e.g., if a different authentication method is needed, one could provide a different AuthService. Follow this pattern by coding to interfaces and using Angular providers for flexibility.
-* '''Keep it consistent with existing patterns:''' Before introducing a new design pattern or library into Zeta, check if there's an established way to achieve the result. For instance, Zeta uses REST for backend communication – a contribution should not add a completely different RPC mechanism. Likewise, Zeta uses Angular Material components and SCSS for styling; contributions should adhere to the same tech stack (e.g., do not add a random jQuery UI component or a new CSS framework).
-* '''Styling and Theming:''' This principle is especially important for styling. Always use constants (preferably existing ones defined in the ''styles'' module) for colors, spacing, fonts, etc., instead of hard-coding values. This ensures compatibility with different themes (like a dark theme). Hard-coding a bright background color, for instance, would break a dark theme. If a new constant is needed, add it to the appropriate file in the `styles` module so it can be reused and themed centrally.
-* '''Test Outside Your Project:''' To ensure your changes are truly generic and don't break other projects, test your new feature outside the project you implemented it for. A practical way is to temporarily integrate and test your change in another Xyna frontend that uses Zeta, such as the ''Modeller GUI''. This helps uncover unintended side effects or project-specific assumptions.
+* '''Keep it consistent with existing patterns:''' Before introducing a new design pattern or library into Zeta, check if there's an established way to achieve the result. For instance, Zeta uses REST for backend communication – a contribution should not add a completely different RPC mechanism. Likewise, Zeta uses Angular Material components and SCSS for styling. Contributions should adhere to the same tech stack (e.g., do not add a random jQuery UI component or a new CSS framework).
+* '''Styling and Theming:''' This principle is especially important for styling. Always use constants (preferably existing ones defined in the ''styles'' module) for colors, spacing, fonts, etc., instead of hard-coding values. This ensures compatibility with different themes. Hard-coding a bright background color, for instance, would break a dark theme. If a new constant is needed, add it to the appropriate file in the ''styles'' module so it can be reused and themed centrally.
+* '''Test Outside Your Project:''' To ensure your changes are truly generic and don't break other projects, test your new feature outside the project you implemented it for. A practical way is to temporarily integrate and test your change in another Xyna frontend that uses Zeta, such as the [https://github.com/Xyna-Factory/xyna-factory-manager/wiki Xyna Factory Manager]. This helps uncover unintended side effects or project-specific assumptions.
 
 By keeping the code generic and extensible, you help Zeta remain a robust foundation for all Xyna frontends.
 
@@ -251,11 +251,6 @@ renderChart(data: Data) {
 '''Lesson:''' When enhancing an existing component, strive to '''integrate''' your changes into the existing flow. Use configuration, inheritance, or overrides of specific protected methods rather than creating parallel execution paths with `if-else` at the top level. This keeps the component maintainable and cohesive.
 
 == Further Reading ==
-
-*   [[XcButton]] - Details on the standard button component.
-*   [[ApiService]] - Guide on using the central API service.
-*   [[a11y]] - Accessibility guidelines and services.
-*   [[i18n]] - Internationalization and translation how-to.
-*   [[styles]] - Theming and styling constants.
-*   [[Developer Collaboration]] - General collaboration norms for the Zeta project.
 *   [Home · Xyna-Factory/xyna-zeta Wiki](https://github.com/Xyna-Factory/xyna-zeta/wiki) - Main wiki page
+*   [[Developer Collaboration]] - General collaboration norms for the Zeta project.
+*   [[ApiService]] - Guide on using the central API service.
