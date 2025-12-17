@@ -46,7 +46,7 @@ Zeta comes with a rich set of components and services. Always prefer using or ex
 
 When the provided components don’t cover your exact use case, consider extending them. Many XC components are designed for extension or composition. For instance, if a new toggle component is needed, you might extend [[XcCheckbox]] or compose it with other base components instead of starting from zero. By reusing the base classes, you inherit existing features (like keyboard accessibility from ''XcCheckbox'') automatically.
 
-On the services side, core singletons like [[ApiService]], [[Login-and-Session-Handling|AuthService]], [[Navigation|NavService]] (routing), etc., should be the go-to choice. Do not bypass these services – for example, do not directly use low-level Angular ''HttpClient'' in a component to call the backend. Instead, add a method in ''ApiService'' (if no appropriate one exists) and have your component call that. This centralizes API communication logic and keeps components free of networking details. The ''ApiService'' also ensures all server requests are typed (leveraging the typed Xyna API classes) and handled consistently, which you get for free by reusing it.
+On the services side, core singletons like [[ApiService]], [[Login-and-Session-Handling|AuthService]], [[Navigation|NavService]] (routing), [[I18n|I18nService]] (for translations), etc., should be the go-to choice. Do not bypass these services – for example, do not directly use low-level Angular ''HttpClient'' in a component to call the backend. Instead, add a method in ''ApiService'' (if no appropriate one exists) and have your component call that. This centralizes API communication logic and keeps components free of networking details. The ''ApiService'' also ensures all server requests are typed (leveraging the typed Xyna API classes) and handled consistently, which you get for free by reusing it.
 
 Additionally, Zeta’s ''base'' module includes foundational utilities (like keyboard event handling, base classes for components, etc.). Apply these rather than duplicating their logic. For example, if implementing a component that needs global keypress detection, use the existing base functionality for key pressing instead of writing a new listener from scratch.
 
@@ -133,14 +133,14 @@ Zeta uses its own [[i18n]] library for translations. When adding user-facing tex
 
 * '''Format of Language Keys:''' Keys follow a hierarchical structure to provide context and avoid collisions: ''context.some.key''. For example, a button in the order module might have the key ''order.list.refreshButton''. The '''context''' (e.g., ''order'') typically corresponds to a module or a major feature area. This structure makes it clear where the text is used and helps translators understand the context, which is crucial for accurate translations.
 * '''Why Include Context?''' A word can have different meanings in different contexts (e.g., "Order" can be a noun or a verb). Including the context in the key prevents ambiguity and ensures the correct translation is used. It also helps organize the translation files logically.
-* '''How to Use:''' In TypeScript, inject the ''T18nService'' and use its ''translate'' method. In templates, use the ''xcTranslate'' pipe or directive provided by Zeta. Always add new keys to the appropriate language files (e.g., ''en.json'') in the ''i18n'' module.
+* '''How to Use:''' In TypeScript, inject the ''I18nService'' and use its ''translate'' method. In templates, use the ''xcTranslate'' pipe or directive provided by Zeta. Always add new keys to the appropriate language files (e.g., ''en.json'') in the ''i18n'' module.
 
 === Accessibility (a11y) ===
 
 Accessibility is a requirement for all components and features in Zeta. The framework includes an [[a11y]] module to support this.
 
 * '''Importance:''' Ensuring the UI is usable by people with disabilities (e.g., screen reader users, keyboard-only users) is a core responsibility. All new features must maintain or improve accessibility.
-* '''Screen Reader Functionality:''' Zeta components manage ARIA attributes, focus trapping, and live announcements via services like [[I18n|A11yService]]. For example, when a modal dialog opens, the ''A11yService'' can move focus into the dialog and trap it there, while also announcing the dialog's title to screen readers.
+* '''Screen Reader Functionality:''' Zeta components manage ARIA attributes, focus trapping, and live announcements via services like ''A11yService''. For example, when a modal dialog opens, the ''A11yService'' can move focus into the dialog and trap it there, while also announcing the dialog's title to screen readers.
 * '''Example:''' When creating a new interactive component, ensure it has appropriate ARIA roles, states, and properties. Use the ''A11yService'' to announce dynamic changes. For instance, if a list is updated asynchronously, you might call ''this.a11yService.announce('List updated with 5 new items')'' to inform screen reader users.
 * '''Testing:''' Test keyboard navigation and screen reader output for any new UI. The ''a11y'' module may provide utilities for testing in development.
 
