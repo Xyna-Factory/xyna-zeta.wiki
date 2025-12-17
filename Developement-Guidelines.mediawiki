@@ -1,5 +1,3 @@
-= UNDER CONSTRUCTION =
-
 This article describes why it's important to maintain high code quality in the Angular/TypeScript library ''Xyna Zeta'' and provides guidelines to achieve this. By adhering to general software engineering principles and following established patterns in the Zeta project, developers can ensure consistency and reliability across the framework. The following sections outline these principles in theory and practice, specific patterns from Zeta’s implementation, coding style expectations and recommendations for a productive development environment in VS Code.
 
 == General Principles ==
