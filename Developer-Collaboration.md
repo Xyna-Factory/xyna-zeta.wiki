@@ -17,4 +17,4 @@ If you want to collaborate and to enhance Zeta, it's easiest to follow these ins
 ## See also
 * [Working with Branches](https://docs.github.com/de/pull-requests/collaborating-with-pull-requests/proposing-changes-to-your-work-with-pull-requests/creating-and-deleting-branches-within-your-repository)
 * [Creating a Pull Request](https://docs.github.com/de/pull-requests/collaborating-with-pull-requests/proposing-changes-to-your-work-with-pull-requests/creating-a-pull-request)
-* [Developement Guidelines](https://github.com/Xyna-Factory/xyna-zeta/wiki/Developement-Guidelines)
+* [Development Guidelines](https://github.com/Xyna-Factory/xyna-zeta/wiki/Development-Guidelines)
