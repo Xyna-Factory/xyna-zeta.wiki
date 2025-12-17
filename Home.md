@@ -36,4 +36,4 @@ Also see the tutorial videos on the [Xyna YouTube channel](https://www.youtube.c
 ### Contribution
 We invite you to contribute to Zeta's developement. To get started, refer to the following sources:
 * [Developer Collaboration](https://github.com/Xyna-Factory/xyna-zeta/wiki/Developer-Collaboration)
-* [Developement Guidelines](https://github.com/Xyna-Factory/xyna-zeta/wiki/Developement-Guidelines)
+* [Development Guidelines](https://github.com/Xyna-Factory/xyna-zeta/wiki/Development-Guidelines)
