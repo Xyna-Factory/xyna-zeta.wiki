@@ -137,7 +137,7 @@ Zeta uses its own [[i18n]] library for translations. When adding user-facing tex
 
 === Accessibility (a11y) ===
 
-Accessibility is a requirement for all components and features in Zeta. The framework includes an [[a11y]] module to support this.
+Accessibility is a requirement for all components and features in Zeta. The framework includes an ''a11y'' module to support this.
 
 * '''Importance:''' Ensuring the UI is usable by people with disabilities (e.g., screen reader users, keyboard-only users) is a core responsibility. All new features must maintain or improve accessibility.
 * '''Screen Reader Functionality:''' Zeta components manage ARIA attributes, focus trapping, and live announcements via services like ''A11yService''. For example, when a modal dialog opens, the ''A11yService'' can move focus into the dialog and trap it there, while also announcing the dialog's title to screen readers.
