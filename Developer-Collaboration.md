@@ -15,6 +15,6 @@ If you want to collaborate and to enhance Zeta, it's easiest to follow these ins
 * you can make as many commits and pushes as you want before making the pull request
 
 ## See also
+* [Development Guidelines](https://github.com/Xyna-Factory/xyna-zeta/wiki/Development-Guidelines)
 * [Working with Branches](https://docs.github.com/de/pull-requests/collaborating-with-pull-requests/proposing-changes-to-your-work-with-pull-requests/creating-and-deleting-branches-within-your-repository)
 * [Creating a Pull Request](https://docs.github.com/de/pull-requests/collaborating-with-pull-requests/proposing-changes-to-your-work-with-pull-requests/creating-a-pull-request)
-* [Development Guidelines](https://github.com/Xyna-Factory/xyna-zeta/wiki/Development-Guidelines)
