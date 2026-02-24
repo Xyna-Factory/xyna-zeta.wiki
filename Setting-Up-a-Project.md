@@ -1,5 +1,3 @@
-TODO
-
 * [Boilerplate](https://github.com/Xyna-Factory/xyna-zeta/wiki/Boilerplate)
 * [Environment](https://github.com/Xyna-Factory/xyna-zeta/wiki/Environment)
 * [Visual Studio Code](https://github.com/Xyna-Factory/xyna-zeta/wiki/VS-Code)
